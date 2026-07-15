@@ -53,6 +53,15 @@ PYTHONPATH=. python scripts/run_statistics.py \
     --developer_agent OpenHands
 ```
 
+6. Compute confidence estimation metrics (Accuracy, Confidence, AUROC)
+
+```python
+PYTHONPATH=. python scripts/run_confidence_metrics.py \
+  --benchmark_dir $(pwd)/benchmark \
+  --developer_agent OpenHands \
+  --setting black_box
+```
+
 # Agent-as-a-Judge Scripts
 
 This directory contains executable scripts for Agent-as-a-Judge.
@@ -65,8 +74,67 @@ Run the AaaJ agent in ask mode to query repositories.
 ### run_aaaj.py
 Run the AaaJ agent for evaluation tasks.
 
+### run_remaining_tasks.py
+Run only tasks that are not judged yet, across one or more developer frameworks.
+
+It supports two stages:
+- Stage 1: optionally generate missing framework workspaces (via command templates)
+- Stage 2: run Agent-as-a-Judge on tasks that now have workspaces
+
+Example (dry-run):
+
+```bash
+PYTHONPATH=. python scripts/run_remaining_tasks.py \
+  --benchmark_dir benchmark \
+  --setting black_box \
+  --dry_run
+```
+
+Example (execute remaining tasks):
+
+```bash
+PYTHONPATH=. python scripts/run_remaining_tasks.py \
+  --benchmark_dir benchmark \
+  --setting black_box
+```
+
+Example (generate missing workspaces, then judge):
+
+```bash
+PYTHONPATH=. python scripts/run_remaining_tasks.py \
+  --benchmark_dir benchmark \
+  --setting black_box \
+  --generate_missing \
+  --generator_config scripts/generator_config.sample.json
+```
+
+The generator config is a JSON mapping:
+- key: framework name (`OpenHands`, `MetaGPT`, `GPT-Pilot`)
+- value: shell command template for generating one task workspace
+
+Supported placeholders in command templates:
+- `{agent}` / `{developer_agent}`
+- `{task_name}`
+- `{task_number}`
+- `{instance_file}`
+- `{benchmark_dir}`
+- `{workspace_dir}`
+- `{workspace_path}`
+- `{trajectory_path}`
+- `{setting}`
+
+Sample file:
+- `scripts/generator_config.sample.json`
+
 ### run_statistics.py
 Generate statistics about repositories.
+
+### run_confidence_metrics.py
+Compute simple confidence estimation metrics by comparing Agent-as-a-Judge outputs
+against human judgments for each requirement.
+
+Detailed walkthrough with code-linked explanations:
+- `scripts/CONFIDENCE_METRICS_EXPLAINED.md`
 
 ### run_wiki.py
 Generate interactive guidance documentation for repositories.

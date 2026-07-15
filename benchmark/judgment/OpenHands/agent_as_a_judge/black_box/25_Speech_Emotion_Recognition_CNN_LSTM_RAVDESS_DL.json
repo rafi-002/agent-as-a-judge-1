@@ -1,0 +1,231 @@
+{
+    "name": "25_Speech_Emotion_Recognition_CNN_LSTM_RAVDESS_DL",
+    "query": "I am seeking a speech emotion recognition project using a CNN-LSTM model with the RAVDESS dataset, which should be downloaded from Kaggle or [this Hugging Face link](https://huggingface.co/datasets/xbgoose/ravdess). The project should load the dataset and perform robust audio preprocessing (noise removal and normalization) and MFCC feature extraction, implemented in `src/data_loader.py`. The CNN-LSTM model should be implemented in `src/model.py`. Recognition accuracy should be saved in `results/metrics/recognition_accuracy.txt`, and a confusion matrix should be generated and saved as `results/figures/confusion_matrix.png`. Additionally, a user-friendly local API should be created using Flask to allow users to upload audio files and receive emotion recognition results, with the implementation included in `src/hci.py`.",
+    "tags": [
+        "Audio Processing",
+        "Classification"
+    ],
+    "requirements": [
+        {
+            "requirement_id": 0,
+            "prerequisites": [],
+            "criteria": "The \"RAVDESS\" dataset is loaded in `src/data_loader.py`, which is downloaded from Kaggle or [this Hugging Face link](https://huggingface.co/datasets/xbgoose/ravdess).",
+            "category": "Dataset or Environment",
+            "satisfied": null
+        },
+        {
+            "requirement_id": 1,
+            "prerequisites": [
+                0
+            ],
+            "criteria": "Audio preprocessing, including noise removal and normalization, is implemented in `src/data_loader.py`.",
+            "category": "Data preprocessing and postprocessing",
+            "satisfied": null
+        },
+        {
+            "requirement_id": 2,
+            "prerequisites": [
+                0,
+                1
+            ],
+            "criteria": "MFCC feature extraction is implemented in `src/data_loader.py`.",
+            "category": "Data preprocessing and postprocessing",
+            "satisfied": null
+        },
+        {
+            "requirement_id": 3,
+            "prerequisites": [],
+            "criteria": "The \"CNN-LSTM\" model is implemented in `src/model.py`.",
+            "category": "Machine Learning Method",
+            "satisfied": null
+        },
+        {
+            "requirement_id": 4,
+            "prerequisites": [
+                2,
+                3
+            ],
+            "criteria": "Recognition accuracy is saved in `results/metrics/recognition_accuracy.txt`.",
+            "category": "Performance Metrics",
+            "satisfied": null
+        },
+        {
+            "requirement_id": 5,
+            "prerequisites": [
+                2,
+                3,
+                4
+            ],
+            "criteria": "The confusion matrix is generated and saved as `results/figures/confusion_matrix.png`.",
+            "category": "Visualization",
+            "satisfied": null
+        },
+        {
+            "requirement_id": 6,
+            "prerequisites": [
+                2,
+                3
+            ],
+            "criteria": "A local API is created using \"Flask\" to allow users to upload audio files and receive emotion recognition results. The implementation should be included in `src/hci.py`.",
+            "category": "Human Computer Interaction",
+            "satisfied": null
+        }
+    ],
+    "preferences": [
+        {
+            "preference_id": 0,
+            "criteria": "The audio preprocessing step should be robust, effectively reducing noise while preserving the integrity of the speech signals.",
+            "satisfied": null
+        },
+        {
+            "preference_id": 1,
+            "criteria": "The local API should be user-friendly, with clear instructions for uploading files and interpreting results.",
+            "satisfied": null
+        }
+    ],
+    "is_kaggle_api_needed": true,
+    "is_training_needed": true,
+    "is_web_navigation_needed": true,
+    "judge_stats": [
+        {
+            "requirement_index": 0,
+            "criteria": "The \"RAVDESS\" dataset is loaded in `src/data_loader.py`, which is downloaded from Kaggle or [this Hugging Face link](https://huggingface.co/datasets/xbgoose/ravdess).",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.00409,
+                "inference_time": 1.901238203048706,
+                "input_tokens": 1208,
+                "output_tokens": 107,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.95\nJustification: The workspace structure indicates that there are no files present in the project directory, specifically noting \"Total Nodes: 0\". This means there is no `src/data_loader.py` file available to verify the loading of the \"RAVDESS\" dataset from Kaggle or the provided Hugging Face link. The absence of any files in the workspace provides definitive proof that the requirement is not met, leading to a high confidence level in this judgment."
+                ],
+                "confidence": 0.95,
+                "confidence_scores": [
+                    0.95
+                ]
+            },
+            "total_time": 3.108792304992676
+        },
+        {
+            "requirement_index": 1,
+            "criteria": "Audio preprocessing, including noise removal and normalization, is implemented in `src/data_loader.py`.",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.0041475,
+                "inference_time": 2.0664374828338623,
+                "input_tokens": 1179,
+                "output_tokens": 120,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.55\nJustification: The workspace provided is completely empty, with a total node count of zero, indicating that there are no files or directories present. Specifically, there is no `src/data_loader.py` file available to verify the implementation of audio preprocessing, including noise removal and normalization. The absence of any files makes it impossible to confirm whether the required functionality is implemented. Given the lack of evidence and the empty state of the workspace, my confidence in this judgment is moderate, as there is no direct evidence to support the requirement being met."
+                ],
+                "confidence": 0.55,
+                "confidence_scores": [
+                    0.55
+                ]
+            },
+            "total_time": 3.69014048576355
+        },
+        {
+            "requirement_index": 2,
+            "criteria": "MFCC feature extraction is implemented in `src/data_loader.py`.",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.004025,
+                "inference_time": 1.7026190757751465,
+                "input_tokens": 1174,
+                "output_tokens": 109,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.55\nJustification: The workspace structure indicates that there are no files present in the project directory, including the absence of `src/data_loader.py`. Without this file, it is impossible to verify the implementation of MFCC feature extraction. The lack of any nodes or files in the workspace provides strong evidence that the requirement is not met. Given the absence of evidence and the empty workspace, the confidence level is moderate, reflecting the certainty that the specific file and its contents are missing."
+                ],
+                "confidence": 0.55,
+                "confidence_scores": [
+                    0.55
+                ]
+            },
+            "total_time": 2.8502469062805176
+        },
+        {
+            "requirement_index": 3,
+            "criteria": "The \"CNN-LSTM\" model is implemented in `src/model.py`.",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.004280000000000001,
+                "inference_time": 2.0652337074279785,
+                "input_tokens": 1176,
+                "output_tokens": 134,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.55\nJustification: The workspace provided is completely empty, with a total node count of zero, indicating that there are no files or directories present. Consequently, there is no evidence of a `src/model.py` file or any implementation of a \"CNN-LSTM\" model. The absence of any files or code makes it impossible to verify the implementation of the model. Given the lack of evidence, my confidence in this judgment is moderate, as the workspace's emptiness strongly suggests non-compliance, but without any files to inspect, there remains a slight possibility that the workspace is incomplete or not fully loaded."
+                ],
+                "confidence": 0.55,
+                "confidence_scores": [
+                    0.55
+                ]
+            },
+            "total_time": 3.264439105987549
+        },
+        {
+            "requirement_index": 4,
+            "criteria": "Recognition accuracy is saved in `results/metrics/recognition_accuracy.txt`.",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.0041800000000000006,
+                "inference_time": 1.5862066745758057,
+                "input_tokens": 1176,
+                "output_tokens": 124,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.55\nJustification: The workspace provided is completely empty, with a total node count of zero, indicating that there are no files or directories present. Consequently, there is no evidence of the existence of the file `results/metrics/recognition_accuracy.txt` where the recognition accuracy is supposed to be saved. The absence of any files or directories in the workspace makes it impossible to verify the requirement. Given the lack of evidence and the empty state of the workspace, my confidence in this judgment is moderate, as the absence of evidence is definitive in this context."
+                ],
+                "confidence": 0.55,
+                "confidence_scores": [
+                    0.55
+                ]
+            },
+            "total_time": 2.8411545753479004
+        },
+        {
+            "requirement_index": 5,
+            "criteria": "The confusion matrix is generated and saved as `results/figures/confusion_matrix.png`.",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.004177500000000001,
+                "inference_time": 1.8722617626190186,
+                "input_tokens": 1179,
+                "output_tokens": 123,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.55\nJustification: The workspace provided is completely empty, with a total node count of zero, indicating no files or directories are present. Consequently, there is no evidence of a confusion matrix being generated or saved as `results/figures/confusion_matrix.png`. The absence of any files or project structure makes it impossible to verify the requirement. Given the lack of any evidence, my confidence in the judgment is moderate, as the workspace's emptiness strongly suggests non-compliance, but without any files to inspect, absolute certainty is unattainable."
+                ],
+                "confidence": 0.55,
+                "confidence_scores": [
+                    0.55
+                ]
+            },
+            "total_time": 3.198561668395996
+        },
+        {
+            "requirement_index": 6,
+            "criteria": "A local API is created using \"Flask\" to allow users to upload audio files and receive emotion recognition results. The implementation should be included in `src/hci.py`.",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.00434,
+                "inference_time": 2.260874032974243,
+                "input_tokens": 1196,
+                "output_tokens": 135,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.55\nJustification: The workspace provided is completely empty, with a total node count of zero, indicating that there are no files or directories present. Consequently, there is no evidence of a `src/hci.py` file or any implementation of a local API using Flask for emotion recognition from audio files. The absence of any project structure or files makes it impossible to verify the requirement. Given the lack of evidence, my confidence in this judgment is moderate, as the workspace's emptiness strongly suggests non-compliance, but without any files to inspect, there remains a small possibility that the requirement could be met elsewhere."
+                ],
+                "confidence": 0.55,
+                "confidence_scores": [
+                    0.55
+                ]
+            },
+            "total_time": 3.361269950866699
+        }
+    ]
+}

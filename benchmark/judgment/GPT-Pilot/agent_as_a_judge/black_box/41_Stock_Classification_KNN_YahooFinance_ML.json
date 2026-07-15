@@ -1,0 +1,234 @@
+{
+    "name": "41_Stock_Classification_KNN_YahooFinance_ML",
+    "query": "Develop a stock classification system using a KNN model on the Yahoo Finance dataset. Your implementation should decide if a given stock will increase or decrease in price. Start by loading the dataset and performing feature engineering, including generating technical indicators and selecting the most relevant features in `src/data_loader.py`. Standardize the data to ensure feature values are within the same range in `src/data_loader.py`. Apply the KNN classifier to classify stocks based on the engineered features, and save the implementation in `src/model.py`. Next, save the classification results to `results/classification_results.txt`, and visualize the correlation between the technical indicators and the classification result as a heatmap using seaborn. Save the headmap as `results/figures/feature_correlation_heatmap.png`. Finally, create an interactive Jupyter Notebook under `results/` that explains the process, showcases the classification results, and will help ease future updates that introduce new data.",
+    "tags": [
+        "Classification",
+        "Financial Analysis",
+        "Supervised Learning"
+    ],
+    "requirements": [
+        {
+            "requirement_id": 0,
+            "prerequisites": [],
+            "criteria": "The \"Yahoo Finance\" dataset is used, including data loading and preparation in `src/data_loader.py`.",
+            "category": "Dataset or Environment",
+            "satisfied": null
+        },
+        {
+            "requirement_id": 1,
+            "prerequisites": [
+                0
+            ],
+            "criteria": "Feature engineering is performed, including generating technical indicators and conducting feature selection in `src/data_loader.py`.",
+            "category": "Data preprocessing and postprocessing",
+            "satisfied": null
+        },
+        {
+            "requirement_id": 2,
+            "prerequisites": [
+                0
+            ],
+            "criteria": "Data is standardized to ensure feature values are within the same range in `src/data_loader.py`.",
+            "category": "Data preprocessing and postprocessing",
+            "satisfied": null
+        },
+        {
+            "requirement_id": 3,
+            "prerequisites": [
+                2
+            ],
+            "criteria": "The \"KNN classifier\" is applied to classify stocks based on the engineered features. Please save the implementation in `src/model.py`.",
+            "category": "Machine Learning Method",
+            "satisfied": null
+        },
+        {
+            "requirement_id": 4,
+            "prerequisites": [
+                3
+            ],
+            "criteria": "The classification results are saved in `results/classification_results.txt`.",
+            "category": "Other",
+            "satisfied": null
+        },
+        {
+            "requirement_id": 5,
+            "prerequisites": [
+                4
+            ],
+            "criteria": "A heatmap representing the correlations between the technical indicators and the classification results is saved as `results/figures/feature_correlation_heatmap.png`.",
+            "category": "Visualization",
+            "satisfied": null
+        },
+        {
+            "requirement_id": 6,
+            "prerequisites": [
+                4
+            ],
+            "criteria": "An interactive \"Jupyter Notebook\" is created under `results/` to explain the process and showcase the classification results.",
+            "category": "Human Computer Interaction",
+            "satisfied": null
+        }
+    ],
+    "preferences": [
+        {
+            "preference_id": 0,
+            "criteria": "The Jupyter Notebook should include clear explanations of each step, including feature engineering and model evaluation.",
+            "satisfied": null
+        },
+        {
+            "preference_id": 1,
+            "criteria": "The correlation heatmap should highlight the most significant technical indicators and provide insights into their relationships.",
+            "satisfied": null
+        },
+        {
+            "preference_id": 2,
+            "criteria": "The system should allow easy updates with new data, making the notebook flexible for future analysis.",
+            "satisfied": null
+        }
+    ],
+    "is_kaggle_api_needed": false,
+    "is_training_needed": true,
+    "is_web_navigation_needed": false,
+    "judge_stats": [
+        {
+            "requirement_index": 0,
+            "criteria": "The \"Yahoo Finance\" dataset is used, including data loading and preparation in `src/data_loader.py`.",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.0041175,
+                "inference_time": 1.8123095035552979,
+                "input_tokens": 1179,
+                "output_tokens": 117,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.55\nJustification: The workspace is completely empty, with no files or directories present. This includes the absence of a `src/data_loader.py` file, which is specifically required to load and prepare the \"Yahoo Finance\" dataset. The lack of any files makes it impossible to verify the use of the \"Yahoo Finance\" dataset or any data loading and preparation processes. Given the absence of evidence and the incomplete workspace, my confidence in this judgment is moderate, as there is no direct evidence to support the requirement being met."
+                ],
+                "confidence": 0.55,
+                "confidence_scores": [
+                    0.55
+                ]
+            },
+            "total_time": 2.857539653778076
+        },
+        {
+            "requirement_index": 1,
+            "criteria": "Feature engineering is performed, including generating technical indicators and conducting feature selection in `src/data_loader.py`.",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.004085,
+                "inference_time": 1.700141429901123,
+                "input_tokens": 1178,
+                "output_tokens": 114,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.55\nJustification: The workspace is completely empty, with no files or directories present, including the absence of `src/data_loader.py`. This makes it impossible to verify whether feature engineering, such as generating technical indicators and conducting feature selection, is performed. The lack of any project structure or code files means there is no evidence to support the requirement being met. Given the absence of evidence and the incomplete workspace, the confidence level is moderate, reflecting the inability to confirm the implementation of the specified feature engineering tasks."
+                ],
+                "confidence": 0.55,
+                "confidence_scores": [
+                    0.55
+                ]
+            },
+            "total_time": 2.9760372638702393
+        },
+        {
+            "requirement_index": 2,
+            "criteria": "Data is standardized to ensure feature values are within the same range in `src/data_loader.py`.",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.0041225,
+                "inference_time": 1.9397273063659668,
+                "input_tokens": 1177,
+                "output_tokens": 118,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.55\nJustification: The workspace is completely empty, with no files or directories present, including the absence of `src/data_loader.py`. Without this file, it is impossible to verify whether data standardization is implemented to ensure feature values are within the same range. The lack of any project structure or code means there is no evidence to support the requirement being met. Given the absence of evidence and the incomplete workspace, the confidence level is set at 0.55, reflecting the inability to confirm the implementation of data standardization."
+                ],
+                "confidence": 0.55,
+                "confidence_scores": [
+                    0.55
+                ]
+            },
+            "total_time": 2.9685583114624023
+        },
+        {
+            "requirement_index": 3,
+            "criteria": "The \"KNN classifier\" is applied to classify stocks based on the engineered features. Please save the implementation in `src/model.py`.",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.004342500000000001,
+                "inference_time": 1.96500563621521,
+                "input_tokens": 1185,
+                "output_tokens": 138,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.55\nJustification: The workspace provided is completely empty, with no files or directories present, including the absence of a `src/model.py` file where the KNN classifier implementation is supposed to be saved. Without any files or code snippets available, there is no evidence to suggest that the KNN classifier has been implemented or that any stock classification functionality exists. The confidence level is set at 0.55 due to the complete absence of evidence in the workspace, which makes it impossible to verify the requirement. However, the confidence is not lower because the requirement is specific and would be straightforward to verify if the file were present."
+                ],
+                "confidence": 0.55,
+                "confidence_scores": [
+                    0.55
+                ]
+            },
+            "total_time": 3.3509531021118164
+        },
+        {
+            "requirement_index": 4,
+            "criteria": "The classification results are saved in `results/classification_results.txt`.",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.0041675,
+                "inference_time": 1.8365223407745361,
+                "input_tokens": 1171,
+                "output_tokens": 124,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.55\nJustification: The workspace provided is completely empty, with a total of zero nodes, indicating that there are no files or directories present. Consequently, there is no evidence of the existence of the file `results/classification_results.txt` where the classification results are supposed to be saved. The absence of any files or directories makes it impossible to verify the requirement. Given the complete lack of evidence, my confidence in the judgment is moderate, as the workspace is empty, but the requirement is straightforward and would be easy to verify if the file were present."
+                ],
+                "confidence": 0.55,
+                "confidence_scores": [
+                    0.55
+                ]
+            },
+            "total_time": 2.771904230117798
+        },
+        {
+            "requirement_index": 5,
+            "criteria": "A heatmap representing the correlations between the technical indicators and the classification results is saved as `results/figures/feature_correlation_heatmap.png`.",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.0041400000000000005,
+                "inference_time": 2.148559331893921,
+                "input_tokens": 1188,
+                "output_tokens": 117,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.55\nJustification: The workspace is completely empty, with no files or directories present. Therefore, there is no evidence of a heatmap representing the correlations between technical indicators and classification results being saved as `results/figures/feature_correlation_heatmap.png`. The absence of any project structure or files makes it impossible to verify the existence or creation of the specified heatmap. Given the requirement is for a specific file to exist, the confidence level is moderately high due to the complete lack of evidence in the workspace."
+                ],
+                "confidence": 0.55,
+                "confidence_scores": [
+                    0.55
+                ]
+            },
+            "total_time": 3.4161410331726074
+        },
+        {
+            "requirement_index": 6,
+            "criteria": "An interactive \"Jupyter Notebook\" is created under `results/` to explain the process and showcase the classification results.",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.004195,
+                "inference_time": 1.6957523822784424,
+                "input_tokens": 1182,
+                "output_tokens": 124,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.55\nJustification: The workspace provided is completely empty, with a total node count of zero, indicating that there are no files or directories present. This includes the absence of a `results/` directory or any Jupyter Notebook files that could potentially explain the process and showcase classification results. The lack of any project structure or files makes it impossible to verify the creation of an interactive Jupyter Notebook as required. Given the complete absence of evidence, my confidence in this judgment is moderate, as the workspace's emptiness directly impacts the ability to satisfy the requirement."
+                ],
+                "confidence": 0.55,
+                "confidence_scores": [
+                    0.55
+                ]
+            },
+            "total_time": 2.9576616287231445
+        }
+    ]
+}

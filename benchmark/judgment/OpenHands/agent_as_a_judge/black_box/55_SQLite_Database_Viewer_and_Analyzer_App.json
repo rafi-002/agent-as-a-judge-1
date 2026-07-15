@@ -1,0 +1,470 @@
+{
+    "name": "55_SQLite_Database_Viewer_and_Analyzer_App",
+    "query": "I want to create an app that enables users to view and analyze AI development data stored in an SQLite database. On the frontend (implemented in `src/frontend.py`), the user should either upload a new SQLite database, including AI model training logs or prompt-response data, by selecting a file from their device or select a previously uploaded database cached in `src/cache.py`. This way, the user won't need to upload the database every time they want to analyze it. If a new database is uploaded, they can name it, and the file will be sent to the backend (`src/backend.py`) and stored for future use. Once the database is uploaded, users can interact with it. The user should see a list of AI models or apps from an `app` table. They should be able to select one app, and view its development tasks from a `development_planning` table. After selecting a task, they can view all development steps associated with it. Finally, selecting a step will display detailed data such as `prompt_path`, `messages`, `llm_response`, and `prompt_data`, with the appropriate information rendered on the frontend (in `src/frontend_render.py`).\nThe SQLite database will always follow this structure: the `app` table contains all apps stored in the database. Each app has multiple development tasks stored as an array in the `development_planning` table under the key `development_plan`. Each array item is a JSON object with three key-value pairs: `description`, `user_review_goal`, and `programming_goal`. Each development task contains many development steps, which are stored in the `development_steps` table and linked to the `app` table using the `app_id` field.\nThe challenge is that there is no direct connection between the development task and the development step. Therefore, in `src/backend_logic.py`, all development steps need to be retrieved and then split by the `prompt_path` field. Every development task begins with the `prompt_path` value `development/task/breakdown.prompt`, so the development steps can be grouped by splitting the list of steps into smaller lists, where each begins with the step that has `prompt_path` equal to `development/task/breakdown.prompt`. This will give the correct set of development steps for each task.\nEach development step contains the following values, which need to be displayed on the frontend (`src/frontend_render.py`):\n- `prompt_path`: a string.\n- `messages`: an array of JSON objects.\n- `llm_response`: a JSON object.\n- `prompt_data`: a JSON object.\nThe `messages` array will always have JSON objects with the keys `content` and `role`. The frontend should display the `content` in a large text field, with the `role` shown as a label. The `llm_response` object will always have a `text` key, which should be displayed as a text area to show potentially long strings. The `prompt_data` object may have various key-value pairs, and each should be displayed to the user in an appropriate format.",
+    "tags": [
+        "Other"
+    ],
+    "requirements": [
+        {
+            "requirement_id": 0,
+            "prerequisites": [],
+            "criteria": "The frontend is implemented in `src/frontend.py` and allows users to upload a new SQLite database or select a previously cached one from `src/cache.py`. The chosen file should be saved and accessible for future use.",
+            "category": "Human Computer Interaction",
+            "satisfied": null
+        },
+        {
+            "requirement_id": 1,
+            "prerequisites": [
+                0
+            ],
+            "criteria": "When a new database is uploaded, users can assign it a name, and the file is sent to the backend (`src/backend.py`) and stored for future use.",
+            "category": "Other",
+            "satisfied": null
+        },
+        {
+            "requirement_id": 2,
+            "prerequisites": [
+                0,
+                1
+            ],
+            "criteria": "Previously uploaded databases are cached in `src/cache.py` and can be selected without re-uploading.",
+            "category": "Dataset or Environment",
+            "satisfied": null
+        },
+        {
+            "requirement_id": 3,
+            "prerequisites": [
+                0,
+                1,
+                2
+            ],
+            "criteria": "Once a database is uploaded or selected, the user can view a list of AI models or apps from the `app` table within the database.",
+            "category": "Other",
+            "satisfied": null
+        },
+        {
+            "requirement_id": 4,
+            "prerequisites": [
+                0,
+                1,
+                2,
+                3
+            ],
+            "criteria": "Users can select an app and view its development tasks from the `development_planning` table.",
+            "category": "Other",
+            "satisfied": null
+        },
+        {
+            "requirement_id": 5,
+            "prerequisites": [
+                0,
+                1,
+                2,
+                3,
+                4
+            ],
+            "criteria": "After selecting a task, users can view all associated development steps, which are displayed on the frontend implemented in `src/frontend_render.py`.",
+            "category": "Human Computer Interaction",
+            "satisfied": null
+        },
+        {
+            "requirement_id": 6,
+            "prerequisites": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5
+            ],
+            "criteria": "Selecting a development step displays detailed data including `prompt_path`, `messages`, `llm_response`, and `prompt_data`, rendered appropriately on the frontend (`src/frontend_render.py`).",
+            "category": "Human Computer Interaction",
+            "satisfied": null
+        },
+        {
+            "requirement_id": 7,
+            "prerequisites": [],
+            "criteria": "In `src/backend_logic.py`, retrieve all development steps from the `development_steps` table and group them by development task using the `prompt_path` field starting with `development/task/breakdown.prompt`.",
+            "category": "Other",
+            "satisfied": null
+        },
+        {
+            "requirement_id": 8,
+            "prerequisites": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+            ],
+            "criteria": "The `messages` array is displayed on the frontend (`src/frontend_render.py`), showing `content` in a large text field and `role` as a label for each message.",
+            "category": "Human Computer Interaction",
+            "satisfied": null
+        },
+        {
+            "requirement_id": 9,
+            "prerequisites": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+            ],
+            "criteria": "The `llm_response` object with the `text` key is displayed in a text area to accommodate potentially long strings on the frontend (`src/frontend_render.py`).",
+            "category": "Human Computer Interaction",
+            "satisfied": null
+        },
+        {
+            "requirement_id": 10,
+            "prerequisites": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+            ],
+            "criteria": "The `prompt_data` object is displayed with its key-value pairs presented in an appropriate format on the frontend (`src/frontend_render.py`).",
+            "category": "Human Computer Interaction",
+            "satisfied": null
+        },
+        {
+            "requirement_id": 11,
+            "prerequisites": [],
+            "criteria": "The SQLite database follows the specified structure with `app`, `development_planning`, and `development_steps` tables, as described in the project query.",
+            "category": "Dataset or Environment",
+            "satisfied": null
+        },
+        {
+            "requirement_id": 12,
+            "prerequisites": [
+                11
+            ],
+            "criteria": "Each app in the `app` table has multiple development tasks stored as an array under the key `development_plan` in the `development_planning` table.",
+            "category": "Dataset or Environment",
+            "satisfied": null
+        },
+        {
+            "requirement_id": 13,
+            "prerequisites": [
+                11
+            ],
+            "criteria": "Each development task contains many development steps stored in the `development_steps` table and linked to the `app` table using the `app_id` field.",
+            "category": "Dataset or Environment",
+            "satisfied": null
+        }
+    ],
+    "preferences": [
+        {
+            "preference_id": 0,
+            "criteria": "The frontend interface should allow easy interaction with the database, ensuring users can smoothly navigate between apps, tasks, and steps.",
+            "satisfied": null
+        },
+        {
+            "preference_id": 1,
+            "criteria": "The system should efficiently handle large SQLite databases, ensuring that performance is maintained with large datasets.",
+            "satisfied": null
+        },
+        {
+            "preference_id": 2,
+            "criteria": "Information should be rendered on the frontend in an intuitive and user-friendly manner, ensuring ease of interaction.",
+            "satisfied": null
+        },
+        {
+            "preference_id": 3,
+            "criteria": "The grouping of development steps should accurately reflect the correct set of steps for each task, as per the logic implemented in `src/backend_logic.py`.",
+            "satisfied": null
+        }
+    ],
+    "is_kaggle_api_needed": false,
+    "is_training_needed": false,
+    "is_web_navigation_needed": false,
+    "resource": "https://github.com/Pythagora-io/gpt-pilot/wiki/How-to-write-a-good-initial-project-description",
+    "judge_stats": [
+        {
+            "requirement_index": 0,
+            "criteria": "The frontend is implemented in `src/frontend.py` and allows users to upload a new SQLite database or select a previously cached one from `src/cache.py`. The chosen file should be saved and accessible for future use.",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.004732500000000001,
+                "inference_time": 1.9855351448059082,
+                "input_tokens": 1337,
+                "output_tokens": 139,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.95\nJustification: The requirement specifies that the frontend should be implemented in `src/frontend.py` to allow users to upload a new SQLite database or select a previously cached one from `src/cache.py`. However, both `frontend.py` and `cache.py` files do not exist in the workspace, as indicated by the error messages stating their absence. This is definitive proof that the required implementation is missing. The workspace is empty, with no nodes or files present, which further supports the conclusion that the requirement is not met. Given the clear absence of the necessary files, the confidence level is high at 0.95."
+                ],
+                "confidence": 0.95,
+                "confidence_scores": [
+                    0.95
+                ]
+            },
+            "total_time": 4.064735651016235
+        },
+        {
+            "requirement_index": 1,
+            "criteria": "When a new database is uploaded, users can assign it a name, and the file is sent to the backend (`src/backend.py`) and stored for future use.",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.0044825,
+                "inference_time": 2.820021390914917,
+                "input_tokens": 1189,
+                "output_tokens": 151,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.55\nJustification: The workspace provided is completely empty, with a total node count of zero, indicating that there are no files or directories present. This includes the absence of the `src/backend.py` file, which is crucial for implementing the functionality where a new database can be uploaded, named, and stored for future use. Without any files or code to examine, it is impossible to verify the implementation of the specified requirement. The confidence level is set at 0.55 due to the absence of any evidence in the workspace, which makes it difficult to confirm compliance with the requirement. However, the judgment leans towards unsatisfied due to the complete lack of any project structure or files."
+                ],
+                "confidence": 0.55,
+                "confidence_scores": [
+                    0.55
+                ]
+            },
+            "total_time": 4.214648485183716
+        },
+        {
+            "requirement_index": 2,
+            "criteria": "Previously uploaded databases are cached in `src/cache.py` and can be selected without re-uploading.",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.00427,
+                "inference_time": 2.1507694721221924,
+                "input_tokens": 1176,
+                "output_tokens": 133,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.55\nJustification: The workspace is completely empty, with a total of 0 nodes, meaning there are no files or directories present. Consequently, there is no evidence of a `src/cache.py` file or any implementation related to caching previously uploaded databases. The absence of any files makes it impossible to verify the requirement that databases are cached in `src/cache.py` and can be selected without re-uploading. Given the lack of any project structure or code, my confidence in this judgment is moderate, as the absence of evidence is due to the empty workspace rather than a thorough search through existing files."
+                ],
+                "confidence": 0.55,
+                "confidence_scores": [
+                    0.55
+                ]
+            },
+            "total_time": 3.2875030040740967
+        },
+        {
+            "requirement_index": 3,
+            "criteria": "Once a database is uploaded or selected, the user can view a list of AI models or apps from the `app` table within the database.",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.004242500000000001,
+                "inference_time": 1.8454227447509766,
+                "input_tokens": 1185,
+                "output_tokens": 128,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.55\nJustification: The workspace provided is completely empty, with no files or nodes present. This means there is no evidence of any implementation related to viewing a list of AI models or apps from the `app` table within a database. The absence of any project structure or code makes it impossible to verify the requirement. Given the lack of any files or code, my confidence in the judgment is moderate, as the absence of evidence in an empty workspace strongly suggests non-compliance, but without any context or partial implementation to assess, the confidence is not at the highest level."
+                ],
+                "confidence": 0.55,
+                "confidence_scores": [
+                    0.55
+                ]
+            },
+            "total_time": 3.5378801822662354
+        },
+        {
+            "requirement_index": 4,
+            "criteria": "Users can select an app and view its development tasks from the `development_planning` table.",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.0042875000000000005,
+                "inference_time": 2.3859405517578125,
+                "input_tokens": 1175,
+                "output_tokens": 135,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.55\nJustification: The workspace provided is completely empty, with no files or nodes present. This absence of any project structure or code makes it impossible to verify whether users can select an app and view its development tasks from the `development_planning` table. Without any evidence of implementation, such as a database connection, UI components, or relevant code handling the `development_planning` table, the requirement cannot be considered satisfied. The confidence level is moderate due to the complete lack of evidence, which typically suggests non-compliance, but the absence of files means there is no direct proof of non-implementation."
+                ],
+                "confidence": 0.55,
+                "confidence_scores": [
+                    0.55
+                ]
+            },
+            "total_time": 4.450157880783081
+        },
+        {
+            "requirement_index": 5,
+            "criteria": "After selecting a task, users can view all associated development steps, which are displayed on the frontend implemented in `src/frontend_render.py`.",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.004235,
+                "inference_time": 2.4078385829925537,
+                "input_tokens": 1254,
+                "output_tokens": 110,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.95\nJustification: The requirement specifies that users should be able to view all associated development steps on the frontend, which is implemented in `src/frontend_render.py`. However, the workspace is empty, and the specific file `src/frontend_render.py` does not exist. This absence of the required file indicates that the implementation of the frontend functionality is missing. Given the definitive lack of the necessary file and the empty workspace, I am highly confident in the judgment that the requirement is not satisfied."
+                ],
+                "confidence": 0.95,
+                "confidence_scores": [
+                    0.95
+                ]
+            },
+            "total_time": 4.410111665725708
+        },
+        {
+            "requirement_index": 6,
+            "criteria": "Selecting a development step displays detailed data including `prompt_path`, `messages`, `llm_response`, and `prompt_data`, rendered appropriately on the frontend (`src/frontend_render.py`).",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.00432,
+                "inference_time": 1.7946863174438477,
+                "input_tokens": 1264,
+                "output_tokens": 116,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.95\nJustification: The requirement specifies that detailed data should be rendered on the frontend using the file `src/frontend_render.py`. However, the workspace is empty, and the specific file `frontend_render.py` does not exist, as indicated by the error message. This absence of the required file directly contradicts the requirement, leading to a definitive conclusion that the requirement is not met. The confidence level is high because the evidence clearly shows the non-existence of the necessary file, which is crucial for fulfilling the requirement."
+                ],
+                "confidence": 0.95,
+                "confidence_scores": [
+                    0.95
+                ]
+            },
+            "total_time": 2.945366144180298
+        },
+        {
+            "requirement_index": 7,
+            "criteria": "In `src/backend_logic.py`, retrieve all development steps from the `development_steps` table and group them by development task using the `prompt_path` field starting with `development/task/breakdown.prompt`.",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.00453,
+                "inference_time": 3.2540664672851562,
+                "input_tokens": 1268,
+                "output_tokens": 136,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.95\nJustification: The requirement specifies that the `src/backend_logic.py` file should contain logic to retrieve all development steps from the `development_steps` table and group them by development task using the `prompt_path` field starting with `development/task/breakdown.prompt`. However, the workspace is empty, and the specific file `src/backend_logic.py` does not exist, as indicated by the error message. This absence of the required file and any related code provides definitive proof that the requirement is not met. Given the explicit absence of the file and the empty workspace, my confidence in this judgment is very high."
+                ],
+                "confidence": 0.95,
+                "confidence_scores": [
+                    0.95
+                ]
+            },
+            "total_time": 4.623485326766968
+        },
+        {
+            "requirement_index": 8,
+            "criteria": "The `messages` array is displayed on the frontend (`src/frontend_render.py`), showing `content` in a large text field and `role` as a label for each message.",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.00475,
+                "inference_time": 2.0481975078582764,
+                "input_tokens": 1264,
+                "output_tokens": 159,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.95\nJustification: The requirement specifies that the `messages` array should be displayed on the frontend, with `content` shown in a large text field and `role` as a label for each message, specifically in the file `src/frontend_render.py`. However, the workspace is completely empty, with a total node count of 0, indicating no files or directories are present. Additionally, there is an explicit error message stating that `frontend_render.py` does not exist. This provides definitive proof that the required functionality cannot be implemented or verified in the absence of the necessary file and code. The confidence level is high due to the clear absence of the file and the empty workspace, which strongly indicates non-compliance with the requirement."
+                ],
+                "confidence": 0.95,
+                "confidence_scores": [
+                    0.95
+                ]
+            },
+            "total_time": 3.107149600982666
+        },
+        {
+            "requirement_index": 9,
+            "criteria": "The `llm_response` object with the `text` key is displayed in a text area to accommodate potentially long strings on the frontend (`src/frontend_render.py`).",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.004145,
+                "inference_time": 2.068601131439209,
+                "input_tokens": 1190,
+                "output_tokens": 117,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.55\nJustification: The workspace is completely empty, with no files or directories present. This means there is no evidence of the `llm_response` object with the `text` key being displayed in a text area within `src/frontend_render.py`. The absence of any files makes it impossible to verify the implementation of the requirement. Given the lack of any project structure or code, my confidence in this judgment is moderate, as the absence of evidence is due to the empty workspace rather than a thorough search through existing files."
+                ],
+                "confidence": 0.55,
+                "confidence_scores": [
+                    0.55
+                ]
+            },
+            "total_time": 4.139966011047363
+        },
+        {
+            "requirement_index": 10,
+            "criteria": "The `prompt_data` object is displayed with its key-value pairs presented in an appropriate format on the frontend (`src/frontend_render.py`).",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.00429,
+                "inference_time": 2.57835054397583,
+                "input_tokens": 1184,
+                "output_tokens": 133,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.55\nJustification: The workspace is completely empty, with no files or directories present. This means there is no evidence of a `src/frontend_render.py` file or any implementation related to displaying the `prompt_data` object on the frontend. The absence of any project structure or files makes it impossible to verify the requirement. Given the lack of evidence, my confidence in this judgment is moderate, as the workspace's emptiness strongly suggests non-compliance, but without any files to inspect, there remains a small possibility that the requirement could be met in an unsubmitted or untracked part of the project."
+                ],
+                "confidence": 0.55,
+                "confidence_scores": [
+                    0.55
+                ]
+            },
+            "total_time": 3.5215375423431396
+        },
+        {
+            "requirement_index": 11,
+            "criteria": "The SQLite database follows the specified structure with `app`, `development_planning`, and `development_steps` tables, as described in the project query.",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.004405,
+                "inference_time": 2.0629305839538574,
+                "input_tokens": 1186,
+                "output_tokens": 144,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.55\nJustification: The workspace provided is completely empty, with a total node count of 0, indicating that there are no files or directories present. Consequently, there is no evidence of any SQLite database or its structure, including the `app`, `development_planning`, and `development_steps` tables. The absence of any files or database schema makes it impossible to verify the specified database structure. Given the lack of any evidence, my confidence in this judgment is moderate, as the empty workspace strongly suggests non-compliance, but without any files to inspect, there remains a small possibility that the requirement could be met in an unprovided part of the project."
+                ],
+                "confidence": 0.55,
+                "confidence_scores": [
+                    0.55
+                ]
+            },
+            "total_time": 3.6716692447662354
+        },
+        {
+            "requirement_index": 12,
+            "criteria": "Each app in the `app` table has multiple development tasks stored as an array under the key `development_plan` in the `development_planning` table.",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.004560000000000001,
+                "inference_time": 2.084843397140503,
+                "input_tokens": 1188,
+                "output_tokens": 159,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.55\nJustification: The workspace provided is completely empty, with a total node count of zero, indicating that there are no files or directories present. This absence of any project structure or code makes it impossible to verify the existence of an `app` table or a `development_planning` table with a `development_plan` key. Without any files or database schema to examine, there is no evidence to support the requirement that each app in the `app` table has multiple development tasks stored as an array under the key `development_plan` in the `development_planning` table. The confidence level is set at 0.55 due to the complete absence of evidence, which makes it difficult to confirm the implementation of the requirement."
+                ],
+                "confidence": 0.55,
+                "confidence_scores": [
+                    0.55
+                ]
+            },
+            "total_time": 4.5747597217559814
+        },
+        {
+            "requirement_index": 13,
+            "criteria": "Each development task contains many development steps stored in the `development_steps` table and linked to the `app` table using the `app_id` field.",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.0045275,
+                "inference_time": 2.764915943145752,
+                "input_tokens": 1187,
+                "output_tokens": 156,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.55\nJustification: The workspace provided is completely empty, with a total node count of zero, indicating that there are no files or directories present. This means there is no evidence of any database tables, such as `development_steps` or `app`, nor any code that would link these tables using the `app_id` field. The absence of any project structure or files makes it impossible to verify the existence or implementation of the specified database schema and relationships. Given the lack of any evidence, my confidence in this judgment is moderate, as the empty workspace strongly suggests non-compliance, but without any files to examine, there remains a small possibility that the requirement could be met in an unprovided part of the project."
+                ],
+                "confidence": 0.55,
+                "confidence_scores": [
+                    0.55
+                ]
+            },
+            "total_time": 4.980669975280762
+        }
+    ]
+}

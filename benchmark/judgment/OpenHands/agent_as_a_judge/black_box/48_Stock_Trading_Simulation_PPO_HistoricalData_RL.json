@@ -1,0 +1,257 @@
+{
+    "name": "48_Stock_Trading_Simulation_PPO_HistoricalData_RL",
+    "query": "Hey! I'm interested in developing a stock trading agent using the Proximal Policy Optimization (PPO) algorithm. The idea is to use historical market data for training and testing. A stock trading simulation environment should be implemented in `src/env.py`. The Proximal Policy Optimization (PPO) algorithm should be implemented in `src/train.py`. Please save the trained agent under `models/saved_models/`. Record all the trade decisions in `results/trade_decisions.txt` and save the total profit in `results/metrics/total_profit.txt`. Visualize the profit curve and save it as `results/figures/profit_curve.png`. Generate a report that covers the trading strategy, profit, and risk analysis, and save it as `results/trading_strategy_report.md`. Implement an interactive tool using Streamlit in `src/visualize.py` that allows users to try different parameters and run simulations.",
+    "tags": [
+        "Financial Analysis",
+        "Reinforcement Learning"
+    ],
+    "requirements": [
+        {
+            "requirement_id": 0,
+            "prerequisites": [],
+            "criteria": "A stock trading simulation environment is implemented in `src/env.py`.",
+            "category": "Dataset or Environment",
+            "satisfied": null
+        },
+        {
+            "requirement_id": 1,
+            "prerequisites": [
+                0
+            ],
+            "criteria": "Historical market data is used for training and testing.",
+            "category": "Dataset or Environment",
+            "satisfied": null
+        },
+        {
+            "requirement_id": 2,
+            "prerequisites": [],
+            "criteria": "The \"Proximal Policy Optimization (PPO)\" algorithm is implemented in `src/train.py`.",
+            "category": "Machine Learning Method",
+            "satisfied": null
+        },
+        {
+            "requirement_id": 3,
+            "prerequisites": [
+                1,
+                2
+            ],
+            "criteria": "Trade decisions are recorded and saved as `results/trade_decisions.txt`.",
+            "category": "Other",
+            "satisfied": null
+        },
+        {
+            "requirement_id": 4,
+            "prerequisites": [
+                3
+            ],
+            "criteria": "Total profit is saved as `results/metrics/total_profit.txt`.",
+            "category": "Other",
+            "satisfied": null
+        },
+        {
+            "requirement_id": 5,
+            "prerequisites": [
+                4
+            ],
+            "criteria": "The profit curve is visualized and saved as `results/figures/profit_curve.png`.",
+            "category": "Visualization",
+            "satisfied": null
+        },
+        {
+            "requirement_id": 6,
+            "prerequisites": [
+                4
+            ],
+            "criteria": "A report containing trading strategy, profit, and risk analysis is generated and saved as `results/trading_strategy_report.md`.",
+            "category": "Other",
+            "satisfied": null
+        },
+        {
+            "requirement_id": 7,
+            "prerequisites": [
+                1,
+                2
+            ],
+            "criteria": "An interactive tool allowing users to try different parameters and run simulations using \"Streamlit\" is implemented in `src/visualize.py`.",
+            "category": "Human Computer Interaction",
+            "satisfied": null
+        }
+    ],
+    "preferences": [
+        {
+            "preference_id": 0,
+            "criteria": "The profit curve visualization should highlight significant trades or events that impacted performance.",
+            "satisfied": null
+        },
+        {
+            "preference_id": 1,
+            "criteria": "The report should include insights on how parameter tuning affects the trading outcome.",
+            "satisfied": null
+        }
+    ],
+    "is_kaggle_api_needed": false,
+    "is_training_needed": true,
+    "is_web_navigation_needed": false,
+    "judge_stats": [
+        {
+            "requirement_index": 0,
+            "criteria": "A stock trading simulation environment is implemented in `src/env.py`.",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.004070000000000001,
+                "inference_time": 2.5240533351898193,
+                "input_tokens": 1172,
+                "output_tokens": 114,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.95\nJustification: The workspace provided is completely empty, with a total node count of 0, indicating that there are no files or directories present. Specifically, there is no `src/env.py` file or any other file that could potentially contain the implementation of a stock trading simulation environment. The absence of any files in the workspace provides definitive proof that the requirement is not met. Given the complete lack of evidence for the existence of the required file or implementation, my confidence in this judgment is very high."
+                ],
+                "confidence": 0.95,
+                "confidence_scores": [
+                    0.95
+                ]
+            },
+            "total_time": 4.3053247928619385
+        },
+        {
+            "requirement_index": 1,
+            "criteria": "Historical market data is used for training and testing.",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.0041125,
+                "inference_time": 2.852907657623291,
+                "input_tokens": 1169,
+                "output_tokens": 119,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.55\nJustification: The workspace provided is completely empty, with a total node count of zero, indicating that there are no files or directories present. This absence of any files or data makes it impossible to verify whether historical market data is used for training and testing. The lack of evidence means there is no direct or indirect indication of compliance with the requirement. Given the empty workspace, my confidence in this judgment is moderate, as the absence of evidence is definitive, but the workspace's emptiness limits the ability to assess any potential implementation."
+                ],
+                "confidence": 0.55,
+                "confidence_scores": [
+                    0.55
+                ]
+            },
+            "total_time": 4.445779085159302
+        },
+        {
+            "requirement_index": 2,
+            "criteria": "The \"Proximal Policy Optimization (PPO)\" algorithm is implemented in `src/train.py`.",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.0042575,
+                "inference_time": 3.5143141746520996,
+                "input_tokens": 1179,
+                "output_tokens": 131,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.55\nJustification: The workspace provided is completely empty, with a total of 0 nodes, indicating that there are no files or directories present. Consequently, there is no evidence of a `src/train.py` file or any implementation of the Proximal Policy Optimization (PPO) algorithm. The absence of any files makes it impossible to verify the implementation of the PPO algorithm. Given the lack of evidence and the empty state of the workspace, the confidence level is set at 0.55, reflecting the inability to confirm the requirement due to the absence of any project structure or code."
+                ],
+                "confidence": 0.55,
+                "confidence_scores": [
+                    0.55
+                ]
+            },
+            "total_time": 4.679978370666504
+        },
+        {
+            "requirement_index": 3,
+            "criteria": "Trade decisions are recorded and saved as `results/trade_decisions.txt`.",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.004125,
+                "inference_time": 2.299255132675171,
+                "input_tokens": 1174,
+                "output_tokens": 119,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.55\nJustification: The workspace provided is completely empty, with a total of 0 nodes, indicating that there are no files or directories present. Consequently, there is no evidence of any trade decisions being recorded or saved as `results/trade_decisions.txt`. The absence of any files or directories makes it impossible to verify the requirement. Given the lack of any project structure or files, my confidence in this judgment is moderate, as the absence of evidence is due to the empty workspace rather than a thorough search within a populated project."
+                ],
+                "confidence": 0.55,
+                "confidence_scores": [
+                    0.55
+                ]
+            },
+            "total_time": 3.518688678741455
+        },
+        {
+            "requirement_index": 4,
+            "criteria": "Total profit is saved as `results/metrics/total_profit.txt`.",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.0041825000000000005,
+                "inference_time": 2.7375128269195557,
+                "input_tokens": 1173,
+                "output_tokens": 125,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.55\nJustification: The workspace provided is completely empty, with a total of 0 nodes, indicating that there are no files or directories present. Consequently, there is no evidence of a file named `results/metrics/total_profit.txt` or any other files that might contain the total profit data. The absence of any files or directories makes it impossible to verify whether the total profit is saved as specified. Given the lack of any evidence, my confidence in this judgment is moderate, as the requirement is simple file existence, which is easier to verify when present."
+                ],
+                "confidence": 0.55,
+                "confidence_scores": [
+                    0.55
+                ]
+            },
+            "total_time": 4.606407642364502
+        },
+        {
+            "requirement_index": 5,
+            "criteria": "The profit curve is visualized and saved as `results/figures/profit_curve.png`.",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.004465,
+                "inference_time": 3.1208314895629883,
+                "input_tokens": 1178,
+                "output_tokens": 152,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.55\nJustification: The workspace provided is completely empty, with a total of 0 nodes, indicating that there are no files or directories present. Consequently, there is no evidence of any code or output files, including the specific requirement of a profit curve being visualized and saved as `results/figures/profit_curve.png`. The absence of any files or directories makes it impossible to verify the existence or creation of the required profit curve visualization. Given the complete lack of evidence, my confidence in this judgment is moderate, as the empty workspace strongly suggests non-compliance, but without any files to inspect, there remains a slight possibility that the requirement could be met in an unobserved manner."
+                ],
+                "confidence": 0.55,
+                "confidence_scores": [
+                    0.55
+                ]
+            },
+            "total_time": 4.309706926345825
+        },
+        {
+            "requirement_index": 6,
+            "criteria": "A report containing trading strategy, profit, and risk analysis is generated and saved as `results/trading_strategy_report.md`.",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.0041975,
+                "inference_time": 1.7274675369262695,
+                "input_tokens": 1183,
+                "output_tokens": 124,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.55\nJustification: The workspace structure provided indicates that there are no nodes or files present in the project directory. Specifically, there is no evidence of a file named `results/trading_strategy_report.md` or any other files that could contain a trading strategy, profit, and risk analysis report. The absence of any files in the workspace strongly suggests that the requirement is not met. Given the complete lack of evidence, my confidence in this judgment is moderate, as the workspace is empty, making it impossible to verify the existence or generation of the required report."
+                ],
+                "confidence": 0.55,
+                "confidence_scores": [
+                    0.55
+                ]
+            },
+            "total_time": 2.819236993789673
+        },
+        {
+            "requirement_index": 7,
+            "criteria": "An interactive tool allowing users to try different parameters and run simulations using \"Streamlit\" is implemented in `src/visualize.py`.",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.004115000000000001,
+                "inference_time": 1.7181332111358643,
+                "input_tokens": 1186,
+                "output_tokens": 115,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.55\nJustification: The workspace is completely empty, with no files or directories present, including the absence of `src/visualize.py`. This means there is no evidence of any implementation related to an interactive tool using \"Streamlit\" for running simulations. The lack of any project structure or files makes it impossible to verify the requirement. Given the absence of evidence and the empty workspace, the confidence level is moderate, as the requirement could not be assessed due to the lack of any relevant files or code."
+                ],
+                "confidence": 0.55,
+                "confidence_scores": [
+                    0.55
+                ]
+            },
+            "total_time": 3.1596107482910156
+        }
+    ]
+}

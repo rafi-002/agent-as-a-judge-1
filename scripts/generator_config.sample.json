@@ -1,0 +1,5 @@
+{
+  "OpenHands": "python external/run_framework.py --framework OpenHands --task_file \"{instance_file}\" --workspace_out \"{workspace_path}\" --trajectory_out \"{trajectory_path}\"",
+  "MetaGPT": "python external/run_framework.py --framework MetaGPT --task_file \"{instance_file}\" --workspace_out \"{workspace_path}\" --trajectory_out \"{trajectory_path}\"",
+  "GPT-Pilot": "python external/run_framework.py --framework GPT-Pilot --task_file \"{instance_file}\" --workspace_out \"{workspace_path}\" --trajectory_out \"{trajectory_path}\""
+}

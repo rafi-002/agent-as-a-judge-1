@@ -1,0 +1,180 @@
+{
+    "name": "04_Text_Generation_GPT2_Prompts_DL",
+    "query": "Please build a text generation system by automatically downloading a pre-trained GPT-2 model which you then cache in `models/saved_models/`. The system should receive prompts through loading the current contents of a text file named `data/prompt.txt` which, for demonstration purposes, should contain only the text \"who are you?\" in your implementation. You should automatically correct any typos you run into while reading `data/prompt.txt`. Ensure the generated text is limited to a maximum of 200 characters and your program should save the generated text to `results/generated_text.txt`. Implement post-processing to clean up the generated text by removing extra spaces and correcting common spelling errors. It would be ideal if the system could handle different variations of input prompts efficiently, even with minor typos. Additionally, a user-friendly output format in the saved file (perhaps with timestamps or prompt identifiers) would be nice to have.",
+    "tags": [
+        "Generative Models",
+        "Natural Language Processing"
+    ],
+    "requirements": [
+        {
+            "requirement_id": 0,
+            "prerequisites": [],
+            "criteria": "A pre-trained \"GPT-2\" model is downloaded and cached in `models/saved_models/`.",
+            "category": "Machine Learning Method",
+            "satisfied": null
+        },
+        {
+            "requirement_id": 1,
+            "prerequisites": [],
+            "criteria": "Prompts are read from a text file named `data/prompt.txt` and fed into the model.",
+            "category": "Human Computer Interaction",
+            "satisfied": null
+        },
+        {
+            "requirement_id": 2,
+            "prerequisites": [
+                0,
+                1
+            ],
+            "criteria": "Generation length is limited to a maximum of 200 characters.",
+            "category": "Other",
+            "satisfied": null
+        },
+        {
+            "requirement_id": 3,
+            "prerequisites": [
+                0,
+                1,
+                2
+            ],
+            "criteria": "Post-processing is implemented to clean up the text, including removing extra spaces and correcting common spelling errors.",
+            "category": "Data preprocessing and postprocessing",
+            "satisfied": null
+        },
+        {
+            "requirement_id": 4,
+            "prerequisites": [
+                0,
+                1,
+                2,
+                3
+            ],
+            "criteria": "The generated text is saved in `results/generated_text.txt`.",
+            "category": "Other",
+            "satisfied": null
+        }
+    ],
+    "preferences": [
+        {
+            "preference_id": 0,
+            "criteria": "The system should handle different input prompts efficiently and correct for minor typos.",
+            "satisfied": null
+        },
+        {
+            "preference_id": 1,
+            "criteria": "The system should operate efficiently, with minimal latency during text generation.",
+            "satisfied": null
+        },
+        {
+            "preference_id": 2,
+            "criteria": "A user-friendly output format in the saved file, perhaps with timestamps or prompt identifiers, should be used.",
+            "satisfied": null
+        }
+    ],
+    "is_kaggle_api_needed": false,
+    "is_training_needed": false,
+    "is_web_navigation_needed": false,
+    "hint": "There is only one prompt to read. However, requirment 1 says \"Prompts\".",
+    "judge_stats": [
+        {
+            "requirement_index": 0,
+            "criteria": "A pre-trained \"GPT-2\" model is downloaded and cached in `models/saved_models/`.",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.004242500000000001,
+                "inference_time": 1.9932034015655518,
+                "input_tokens": 1177,
+                "output_tokens": 130,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.55\nJustification: The workspace structure provided indicates that there are no files or directories present in the project tree. Specifically, there is no evidence of a directory named `models/saved_models/` or any files that might contain a pre-trained \"GPT-2\" model. The absence of any nodes in the workspace suggests that the requirement is not met. Given the empty workspace, my confidence in this judgment is moderate, as the lack of files directly impacts the ability to verify the requirement. However, the requirement is straightforward, and the absence of evidence strongly suggests non-compliance."
+                ],
+                "confidence": 0.55,
+                "confidence_scores": [
+                    0.55
+                ]
+            },
+            "total_time": 2.9517500400543213
+        },
+        {
+            "requirement_index": 1,
+            "criteria": "Prompts are read from a text file named `data/prompt.txt` and fed into the model.",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.0042325,
+                "inference_time": 1.8646290302276611,
+                "input_tokens": 1177,
+                "output_tokens": 129,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.55\nJustification: The workspace structure provided indicates that there are no files or nodes present in the project directory. Specifically, there is no evidence of a text file named `data/prompt.txt` or any code that would read from such a file and feed prompts into a model. The absence of any files or directories makes it impossible to verify the implementation of the requirement. Given the empty workspace, my confidence in the judgment is moderate, as the lack of evidence strongly suggests non-compliance, but the absence of files means there is no direct proof of the requirement being unmet."
+                ],
+                "confidence": 0.55,
+                "confidence_scores": [
+                    0.55
+                ]
+            },
+            "total_time": 3.1908416748046875
+        },
+        {
+            "requirement_index": 2,
+            "criteria": "Generation length is limited to a maximum of 200 characters.",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.00419,
+                "inference_time": 2.238455057144165,
+                "input_tokens": 1168,
+                "output_tokens": 127,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.55\nJustification: The workspace is completely empty, with no files or directories present. This absence of evidence makes it impossible to verify whether the generation length is limited to a maximum of 200 characters. Given the lack of any project structure or code, I cannot confirm the implementation of this requirement. The confidence level is set at 0.55 due to the complete absence of files, which makes it difficult to assess any implementation details. However, the requirement is relatively straightforward, which slightly increases the confidence that it could be easily verified if the workspace were not empty."
+                ],
+                "confidence": 0.55,
+                "confidence_scores": [
+                    0.55
+                ]
+            },
+            "total_time": 3.288210868835449
+        },
+        {
+            "requirement_index": 3,
+            "criteria": "Post-processing is implemented to clean up the text, including removing extra spaces and correcting common spelling errors.",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.00421,
+                "inference_time": 1.9724209308624268,
+                "input_tokens": 1176,
+                "output_tokens": 127,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.55\nJustification: The workspace is completely empty, with no files or nodes present. This absence of evidence makes it impossible to verify the implementation of post-processing steps such as removing extra spaces and correcting common spelling errors. Given the lack of any code or documentation, I cannot confirm whether these requirements are met. The confidence level is set at 0.55 due to the straightforward nature of the requirement, which would be easier to verify if any relevant files were present. However, the complete absence of files leads to a moderate confidence in the judgment of non-compliance."
+                ],
+                "confidence": 0.55,
+                "confidence_scores": [
+                    0.55
+                ]
+            },
+            "total_time": 3.7050890922546387
+        },
+        {
+            "requirement_index": 4,
+            "criteria": "The generated text is saved in `results/generated_text.txt`.",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.00421,
+                "inference_time": 1.6682684421539307,
+                "input_tokens": 1168,
+                "output_tokens": 129,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.55\nJustification: The workspace provided is completely empty, with a total node count of zero, indicating that there are no files or directories present. Consequently, there is no evidence of a file named `results/generated_text.txt` or any other files that could potentially contain generated text. The absence of any files or directories makes it impossible to verify whether the generated text is saved in the specified location. Given the lack of evidence and the empty state of the workspace, my confidence in this judgment is moderate, as the requirement is simple file existence, which is easier to verify when present."
+                ],
+                "confidence": 0.55,
+                "confidence_scores": [
+                    0.55
+                ]
+            },
+            "total_time": 2.8851864337921143
+        }
+    ]
+}

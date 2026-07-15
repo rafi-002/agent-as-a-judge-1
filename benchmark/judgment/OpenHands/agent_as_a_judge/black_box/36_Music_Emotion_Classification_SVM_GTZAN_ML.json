@@ -1,0 +1,243 @@
+{
+    "name": "36_Music_Emotion_Classification_SVM_GTZAN_ML",
+    "query": "Help me develop a project for music emotion classification using an SVM model with the GTZAN dataset. The project should include audio preprocessing using librosa for noise removal and normalization, MFCC feature extraction with 13 coefficients, and the use of a linear SVM classifier with hyperparameter tuning. The dataset loading, audio preprocessing, including noise removal and normalization, and MFCC feature extraction must be implemented in `src/data_loader.py`. Implement the SVM classifier in `src/model.py`. Save the classification results to `results/predictions.txt`, visualize audio spectrograms with librosa (saving them to `results/figures/`), and create an interactive webpage in `src/app.py` with Streamlit that allows real-time audio file uploads and displays both classification results and spectrograms in `results/figures/`. Ensure efficient resource management with attention to automatically managing the launch and termination of the Streamlit webpage.",
+    "tags": [
+        "Audio Processing",
+        "Classification"
+    ],
+    "requirements": [
+        {
+            "requirement_id": 0,
+            "prerequisites": [],
+            "criteria": "The \"GTZAN\" music emotion loaded in `src/data_loader.py`.",
+            "category": "Dataset or Environment",
+            "satisfied": null
+        },
+        {
+            "requirement_id": 1,
+            "prerequisites": [
+                0
+            ],
+            "criteria": "Audio preprocessing, including noise removal and normalization, is performed in `src/data_loader.py`.",
+            "category": "Data preprocessing and postprocessing",
+            "satisfied": null
+        },
+        {
+            "requirement_id": 2,
+            "prerequisites": [
+                0,
+                1
+            ],
+            "criteria": "MFCC feature extraction is implemented in `src/data_loader.py`.",
+            "category": "Data preprocessing and postprocessing",
+            "satisfied": null
+        },
+        {
+            "requirement_id": 3,
+            "prerequisites": [
+                1,
+                2
+            ],
+            "criteria": "A \"SVM classifier\" is implemented in `src/model.py`.",
+            "category": "Machine Learning Method",
+            "satisfied": null
+        },
+        {
+            "requirement_id": 4,
+            "prerequisites": [
+                3
+            ],
+            "criteria": "The classification results are saved in `results/predictions.txt`.",
+            "category": "Other",
+            "satisfied": null
+        },
+        {
+            "requirement_id": 5,
+            "prerequisites": [
+                0,
+                1,
+                2,
+                3
+            ],
+            "criteria": "Audio spectrograms are visualized with \"librosa\" and saved to `results/figures/`.",
+            "category": "Visualization",
+            "satisfied": null
+        },
+        {
+            "requirement_id": 6,
+            "prerequisites": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5
+            ],
+            "criteria": "An interactive web page is created in `src/app.py` using \"Streamlit\" to display classification results and spectrograms in `results/figures/`.",
+            "category": "Human Computer Interaction",
+            "satisfied": null
+        }
+    ],
+    "preferences": [
+        {
+            "preference_id": 0,
+            "criteria": "The \"Streamlit\" webpage should allow users to upload new audio files and view the classification results in real-time.",
+            "satisfied": null
+        },
+        {
+            "preference_id": 1,
+            "criteria": "The spectrogram visualizations should include options to adjust the frequency range and time resolution for deeper analysis.",
+            "satisfied": null
+        },
+        {
+            "preference_id": 2,
+            "criteria": "The system should perform efficient resource management especially on managing the launch and termination of the Streamlit webpage.",
+            "satisfied": null
+        }
+    ],
+    "is_kaggle_api_needed": false,
+    "is_training_needed": true,
+    "is_web_navigation_needed": false,
+    "judge_stats": [
+        {
+            "requirement_index": 0,
+            "criteria": "The \"GTZAN\" music emotion loaded in `src/data_loader.py`.",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.004217500000000001,
+                "inference_time": 1.9637606143951416,
+                "input_tokens": 1175,
+                "output_tokens": 128,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.55\nJustification: The workspace provided is completely empty, with a total node count of 0, indicating that there are no files or directories present. Specifically, there is no `src/data_loader.py` file available to verify whether the \"GTZAN\" music emotion data is being loaded. The absence of any files makes it impossible to confirm the implementation of the data loading requirement. Given the lack of evidence and the empty state of the workspace, the confidence level is set at 0.55, reflecting the default range for simple file existence requirements in an incomplete workspace."
+                ],
+                "confidence": 0.55,
+                "confidence_scores": [
+                    0.55
+                ]
+            },
+            "total_time": 3.996706485748291
+        },
+        {
+            "requirement_index": 1,
+            "criteria": "Audio preprocessing, including noise removal and normalization, is performed in `src/data_loader.py`.",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.0038025000000000003,
+                "inference_time": 2.033458948135376,
+                "input_tokens": 1177,
+                "output_tokens": 86,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.95\nJustification: The workspace is completely empty, with no files or directories present, including the absence of `src/data_loader.py`. This definitive lack of evidence strongly indicates that audio preprocessing, including noise removal and normalization, is not performed in the specified file. Given the complete absence of any project structure or files, my confidence in this judgment is very high."
+                ],
+                "confidence": 0.95,
+                "confidence_scores": [
+                    0.95
+                ]
+            },
+            "total_time": 3.1227829456329346
+        },
+        {
+            "requirement_index": 2,
+            "criteria": "MFCC feature extraction is implemented in `src/data_loader.py`.",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.00417,
+                "inference_time": 2.1197152137756348,
+                "input_tokens": 1172,
+                "output_tokens": 124,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.55\nJustification: The workspace provided is completely empty, with a total node count of 0, indicating that there are no files or directories present. Consequently, there is no `src/data_loader.py` file available to verify the implementation of MFCC feature extraction. The absence of any files or code makes it impossible to confirm the requirement. Given the lack of evidence due to the empty workspace, my confidence in this judgment is moderate, as the absence of files strongly suggests non-compliance, but the possibility of an incomplete workspace leaves some room for uncertainty."
+                ],
+                "confidence": 0.55,
+                "confidence_scores": [
+                    0.55
+                ]
+            },
+            "total_time": 3.2451462745666504
+        },
+        {
+            "requirement_index": 3,
+            "criteria": "A \"SVM classifier\" is implemented in `src/model.py`.",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.004092500000000001,
+                "inference_time": 2.347492218017578,
+                "input_tokens": 1173,
+                "output_tokens": 116,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.55\nJustification: The workspace provided is completely empty, with a total node count of 0, indicating that there are no files or directories present, including the `src/model.py` file where the SVM classifier implementation is supposed to be located. Due to the absence of any files, it is impossible to verify the implementation of an SVM classifier. The confidence level is set at 0.55, reflecting the absence of evidence in an incomplete workspace, which makes it difficult to confirm the requirement's fulfillment."
+                ],
+                "confidence": 0.55,
+                "confidence_scores": [
+                    0.55
+                ]
+            },
+            "total_time": 4.346369981765747
+        },
+        {
+            "requirement_index": 4,
+            "criteria": "The classification results are saved in `results/predictions.txt`.",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.00417,
+                "inference_time": 2.4368629455566406,
+                "input_tokens": 1172,
+                "output_tokens": 124,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.55\nJustification: The workspace provided is completely empty, with a total node count of zero, indicating that there are no files or directories present. Consequently, there is no evidence of a `results/predictions.txt` file or any other files that might contain classification results. The absence of any files makes it impossible to verify whether the classification results are saved as specified. Given the lack of evidence and the empty state of the workspace, my confidence in this judgment is moderate, as the requirement is simple file existence, which is easier to verify when present."
+                ],
+                "confidence": 0.55,
+                "confidence_scores": [
+                    0.55
+                ]
+            },
+            "total_time": 3.498990774154663
+        },
+        {
+            "requirement_index": 5,
+            "criteria": "Audio spectrograms are visualized with \"librosa\" and saved to `results/figures/`.",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.0043075000000000006,
+                "inference_time": 1.9363985061645508,
+                "input_tokens": 1215,
+                "output_tokens": 127,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.95\nJustification: The requirement specifies that audio spectrograms should be visualized using \"librosa\" and saved to the directory `results/figures/`. However, the workspace is completely empty, with a total node count of zero, indicating no files or directories are present. Additionally, an attempt to access the `results/figures/` directory resulted in an error, confirming its non-existence. Given the absence of any files or directories, there is definitive proof that the requirement is not met, leading to a high confidence level in this judgment."
+                ],
+                "confidence": 0.95,
+                "confidence_scores": [
+                    0.95
+                ]
+            },
+            "total_time": 3.563776731491089
+        },
+        {
+            "requirement_index": 6,
+            "criteria": "An interactive web page is created in `src/app.py` using \"Streamlit\" to display classification results and spectrograms in `results/figures/`.",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.00434,
+                "inference_time": 2.0850882530212402,
+                "input_tokens": 1192,
+                "output_tokens": 136,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.55\nJustification: The workspace structure provided indicates that there are no files or directories present in the project tree. Specifically, there is no evidence of a `src/app.py` file or any files within a `results/figures/` directory. Without these files, it is impossible to verify the creation of an interactive web page using Streamlit or the display of classification results and spectrograms. The absence of any nodes in the workspace suggests that the implementation is missing entirely. Given the requirement for specific file existence and implementation, the confidence level is moderate due to the complete lack of evidence in the workspace."
+                ],
+                "confidence": 0.55,
+                "confidence_scores": [
+                    0.55
+                ]
+            },
+            "total_time": 3.6291468143463135
+        }
+    ]
+}

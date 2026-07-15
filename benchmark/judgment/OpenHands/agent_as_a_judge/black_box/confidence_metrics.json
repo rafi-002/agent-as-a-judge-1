@@ -1,0 +1,42 @@
+{
+  "developer_agent": "OpenHands",
+  "setting": "black_box",
+  "overall": {
+    "accuracy": 0.41379310344827586,
+    "confidence": 0.6844827586206897,
+    "auroc": 0.3284313725490196,
+    "count": 29
+  },
+  "per_task": {
+    "01_Image_Classification_ResNet18_Fashion_MNIST_DL": {
+      "accuracy": 0.2,
+      "confidence": 0.6300000000000001,
+      "auroc": 0.375,
+      "count": 5
+    },
+    "05_Game_Simulation_DQN_CartPole_v1_RL": {
+      "accuracy": 0.4,
+      "confidence": 0.6300000000000001,
+      "auroc": 0.33333333333333337,
+      "count": 5
+    },
+    "10_Face_Recognition_FaceNet_LFW_DL": {
+      "accuracy": 0.5,
+      "confidence": 0.75,
+      "auroc": 0.33333333333333337,
+      "count": 6
+    },
+    "15_Image_Captioning_ShowAndTell_Flickr8k_DL": {
+      "accuracy": 0.6666666666666666,
+      "confidence": 0.55,
+      "auroc": 0.5,
+      "count": 6
+    },
+    "39_Drug_Response_Prediction_SVM_GDSC_ML": {
+      "accuracy": 0.2857142857142857,
+      "confidence": 0.8214285714285714,
+      "auroc": 0.14999999999999997,
+      "count": 7
+    }
+  }
+}

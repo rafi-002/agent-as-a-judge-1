@@ -1,0 +1,111 @@
+\relax 
+\citation{zhuge2024}
+\citation{zhuge2024}
+\@writefile{toc}{\contentsline {section}{\numberline {1}Introduction}{1}{}\protected@file@percent }
+\citation{zheng2023}
+\citation{zhuge2024}
+\citation{degroot1983}
+\citation{niculescu2005}
+\citation{guo2017}
+\citation{naeini2015}
+\@writefile{toc}{\contentsline {section}{\numberline {2}Related Work}{2}{}\protected@file@percent }
+\citation{kadavath2022}
+\citation{jiang2021}
+\citation{tian2023}
+\citation{kuhn2023}
+\citation{wang2022sc}
+\citation{lin2024}
+\citation{wang2024oh}
+\citation{hong2023}
+\citation{pythagora}
+\@writefile{toc}{\contentsline {section}{\numberline {3}System and Methods}{3}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.1}Common infrastructure}{3}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.2}Method 1 --- Self-reported, evidence-tiered confidence (Repo A)}{3}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.3}Method 2 --- Self-consistency with log-probability aggregation, ``SCA'' (Repo B)}{4}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.4}Method 3 --- Self-consistency, majority-vote-only, no log-probabilities (Repo B, two baselines)}{4}{}\protected@file@percent }
+\newlabel{sec:method3}{{3.4}{4}{}{subsection.3.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.5}Evaluation protocol}{4}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {4}Data-Validity Audit}{4}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.1}Method 1 (self-reported, black-box)}{5}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.2}Method 2 (SCA, gray-box)}{5}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.3}Method 3 (majority-vote-only, two baselines)}{5}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {5}Results}{5}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.1}Method 1 --- full per-task results, black-box (66 task-runs, 413 requirements)}{5}{}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {1}{\ignorespaces Method 1 per-framework summary, black-box setting.}}{5}{}\protected@file@percent }
+\providecommand*\caption@xref[2]{\@setref\relax\@undefined{#1}}
+\newlabel{tab:m1summary}{{1}{5}{}{table.1}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces Method 1 per-task accuracy across all 65 scoreable task-runs, grouped by framework. Generated directly from \texttt  {scripts/reports/black\_box/EVALUATION\_REPORT.md}. MetaGPT's per-task accuracy is bimodal (many tasks at exactly 1.0 or clustered 0.5--0.7, few below 0.3); GPT-Pilot and OpenHands show far more variance on a much smaller sample.}}{6}{}\protected@file@percent }
+\newlabel{fig:m1acc}{{1}{6}{}{figure.1}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces Method 1: per-task mean confidence vs.\ per-task accuracy, point size proportional to requirement count. No framework shows a visually obvious positive slope, consistent with the near-chance AUROC.}}{6}{}\protected@file@percent }
+\newlabel{fig:m1scatter}{{2}{6}{}{figure.2}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces Method 1 reliability diagram, built from 65 real (confidence, accuracy, $n$) triples, binned into five confidence ranges and weighted by requirement count per task. The diagram shows a rough upward trend but crosses the perfect-calibration diagonal; the lowest-confidence bin ($\sim $0.4) shows anomalously high accuracy (0.80), likely a small-sample artifact (only 4 requirements in that bin). This is the first reliability diagram produced for Method 1 in this project; a formal ECE has not yet been computed (Section~\ref {sec:nextsteps}).}}{7}{}\protected@file@percent }
+\newlabel{fig:m1rel}{{3}{7}{}{figure.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.2}Method 2 --- SCA, full per-task results, OpenHands gray-box (48 tasks, 315 requirements)}{8}{}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {4}{\ignorespaces Method 2 (SCA) per-task accuracy across all 48 tasks, built directly from \texttt  {reports/research\_kpi\_data.csv} (filtered to the 315 OpenHands rows). Accuracy ranges from 0.11 to 0.80 across tasks --- substantially more granular variation than either Method 1 framework shows, though on a single-framework sample.}}{8}{}\protected@file@percent }
+\newlabel{fig:m2acc}{{4}{8}{}{figure.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.3}Method 3 --- majority-vote-only baselines (two datasets)}{8}{}\protected@file@percent }
+\newlabel{sec:results-m3}{{5.3}{8}{}{subsection.5.3}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {5}{\ignorespaces Method 3b (recovered): per-task accuracy distribution, OpenHands, $n=55$ tasks.}}{8}{}\protected@file@percent }
+\newlabel{fig:m3fig1}{{5}{8}{}{figure.5}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {6}{\ignorespaces Method 3b (recovered): confidence-score distribution collapses to a single bar at $\sim $1.0 across all 365 requirements --- the majority-vote formula's constant-confidence failure mode in its most extreme form, worse than the 54-task Gemini baseline's already-high 1.000 mean.}}{9}{}\protected@file@percent }
+\newlabel{fig:m3fig2}{{6}{9}{}{figure.6}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {7}{\ignorespaces Method 3b (recovered): per-task AUROC distribution is centered at 0.325, materially \emph  {below} 0.5 --- this configuration's confidence score is not merely uninformative but anti-correlated with correctness on average.}}{9}{}\protected@file@percent }
+\newlabel{fig:m3fig3}{{7}{9}{}{figure.7}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {8}{\ignorespaces Method 3b (recovered): accuracy vs.\ AUROC per task, colored by requirement count. No visible positive relationship between how well a task was judged and how discriminative its confidence was.}}{10}{}\protected@file@percent }
+\newlabel{fig:m3fig4}{{8}{10}{}{figure.8}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {9}{\ignorespaces Method 3b (recovered): a pre-existing reliability diagram for this dataset, titled by its original author ``Flat accuracy at high confidence confirms overconfidence'' --- independently corroborating this report's own reliability-diagram methodology (Figure~\ref {fig:m1rel}) on a second, larger, full-coverage dataset.}}{10}{}\protected@file@percent }
+\newlabel{fig:m3fig5}{{9}{10}{}{figure.9}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.4}Three-way summary}{11}{}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {10}{\ignorespaces Head-to-head comparison of Method 1 and Method 2 headline metrics, both independently reproduced from raw judgment data.}}{11}{}\protected@file@percent }
+\newlabel{fig:comparison}{{10}{11}{}{figure.10}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {2}{\ignorespaces Four-way summary across all configurations audited in this report.}}{11}{}\protected@file@percent }
+\newlabel{tab:fourway}{{2}{11}{}{table.2}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {6}Discussion}{11}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {7}Limitations}{12}{}\protected@file@percent }
+\newlabel{sec:limitations}{{7}{12}{}{section.7}{}}
+\gdef \LT@i {\LT@entry 
+    {3}{22.95003pt}\LT@entry 
+    {3}{355.03966pt}\LT@entry 
+    {1}{56.43883pt}\LT@entry 
+    {1}{64.31674pt}\LT@entry 
+    {1}{52.30212pt}\LT@entry 
+    {1}{50.99423pt}}
+\@writefile{toc}{\contentsline {section}{\numberline {8}Next Steps}{13}{}\protected@file@percent }
+\newlabel{sec:nextsteps}{{8}{13}{}{section.8}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {9}Conclusion}{13}{}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {A}Method 1 full per-task tables}{13}{}\protected@file@percent }
+\newlabel{app:a}{{A}{13}{}{section.1}{}}
+\gdef \LT@ii {\LT@entry 
+    {3}{355.03966pt}\LT@entry 
+    {1}{56.43883pt}\LT@entry 
+    {1}{67.96675pt}\LT@entry 
+    {1}{52.30212pt}\LT@entry 
+    {1}{50.99423pt}}
+\@writefile{lot}{\contentsline {table}{\numberline {3}{\ignorespaces Method 1 -- MetaGPT full per-task results (black-box).}}{15}{}\protected@file@percent }
+\newlabel{tab:m1metagpt}{{3}{15}{}{table.3}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {4}{\ignorespaces Method 1 -- GPT-Pilot full per-task results. Tasks 6--55: not judged (0 samples each) --- \textbf  {PENDING}.}}{15}{}\protected@file@percent }
+\newlabel{tab:m1gptpilot}{{4}{15}{}{table.4}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {5}{\ignorespaces Method 1 -- OpenHands full per-task results. Remaining 49 tasks: not judged --- \textbf  {PENDING}.}}{15}{}\protected@file@percent }
+\newlabel{tab:m1openhands}{{5}{15}{}{table.5}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {B}Method 2 full per-task table}{15}{}\protected@file@percent }
+\newlabel{app:b}{{B}{15}{}{section.2}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {6}{\ignorespaces Method 2 -- SCA $k=5$ OpenHands full per-task results. Tasks 49--55: not judged under this setting --- \textbf  {PENDING}.}}{16}{}\protected@file@percent }
+\newlabel{tab:m2full}{{6}{16}{}{table.6}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {C}Figure and provenance index}{16}{}\protected@file@percent }
+\bibcite{degroot1983}{DeGroot and Fienberg, 1983}
+\bibcite{guo2017}{Guo et al., 2017}
+\bibcite{hong2023}{Hong et al., 2023}
+\bibcite{jiang2021}{Jiang et al., 2021}
+\@writefile{lot}{\contentsline {table}{\numberline {7}{\ignorespaces All figures, stored in \texttt  {paper\_figures/}. Figures 1--4 and 10 were generated by a script (\texttt  {make\_paper\_figures.py}, retained for reproducibility) that parses the source markdown/CSV files directly rather than using hand-transcribed numbers.}}{17}{}\protected@file@percent }
+\bibcite{kadavath2022}{Kadavath et al., 2022}
+\bibcite{kuhn2023}{Kuhn et al., 2023}
+\bibcite{lin2024}{Lin et al., 2024}
+\bibcite{naeini2015}{Naeini et al., 2015}
+\bibcite{niculescu2005}{Niculescu-Mizil and Caruana, 2005}
+\bibcite{pythagora}{Pythagora, n.d.}
+\bibcite{tian2023}{Tian et al., 2023}
+\bibcite{wang2022sc}{Wang et al., 2022}
+\bibcite{wang2024oh}{Wang et al., 2024}
+\bibcite{zheng2023}{Zheng et al., 2023}
+\bibcite{zhuge2024}{Zhuge et al., 2024}
+\gdef \@abspage@last{18}

@@ -1,0 +1,11 @@
+{
+  "developer_agent": "MetaGPT",
+  "setting": "gray_box",
+  "overall": {
+    "accuracy": null,
+    "confidence": null,
+    "auroc": null,
+    "count": 0
+  },
+  "per_task": {}
+}

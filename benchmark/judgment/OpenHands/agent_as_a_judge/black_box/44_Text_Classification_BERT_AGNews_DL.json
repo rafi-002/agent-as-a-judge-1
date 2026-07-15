@@ -1,0 +1,205 @@
+{
+    "name": "44_Text_Classification_BERT_AGNews_DL",
+    "query": "Hey! Could you help me build a text classification system using a pretrained BERT model on the AG News dataset? Start by loading and preprocessing the data in `src/data_loader.py` (including removing whatever noise you can and performing tokenization). Once that's done, please save the BERT model parameters under `models/saved_models/`. Apply the BERT model and save the classification results to `results/results.txt`. Also, visualize the confusion matrix using seaborn and save it as `results/figures/confusion_matrix.png`. Finally, create an interactive Jupyter Notebook to display the input texts alongside their classification results under `results/`. It would be great if the notebook explained how transfer learning was used and its impact on the model's performance. Likewise, it would be good if your implementation is straightforward to swap out the dataset, including the code to retrain BERT. Thanks a bunch!",
+    "tags": [
+        "Classification",
+        "Natural Language Processing",
+        "Supervised Learning"
+    ],
+    "requirements": [
+        {
+            "requirement_id": 0,
+            "prerequisites": [],
+            "criteria": "The \"AG News\" dataset is loaded in `src/data_loader.py`.",
+            "category": "Dataset or Environment",
+            "satisfied": null
+        },
+        {
+            "requirement_id": 1,
+            "prerequisites": [
+                0
+            ],
+            "criteria": "Data preprocessing is performed in `src/data_loader.py`, including noise removal and tokenization.",
+            "category": "Data preprocessing and postprocessing",
+            "satisfied": null
+        },
+        {
+            "requirement_id": 2,
+            "prerequisites": [
+                1
+            ],
+            "criteria": "The \"BERT\" model is applied for text classification and the parameters are saved under `models/saved_models/`.",
+            "category": "Machine Learning Method",
+            "satisfied": null
+        },
+        {
+            "requirement_id": 3,
+            "prerequisites": [
+                2
+            ],
+            "criteria": "The classification results are saved as `results/results.txt`.",
+            "category": "Other",
+            "satisfied": null
+        },
+        {
+            "requirement_id": 4,
+            "prerequisites": [
+                2
+            ],
+            "criteria": "The confusion matrix of classification result is visualized using \"seaborn,\" and saved as `results/figures/confusion_matrix.png`.",
+            "category": "Visualization",
+            "satisfied": null
+        },
+        {
+            "requirement_id": 5,
+            "prerequisites": [
+                3
+            ],
+            "criteria": "An interactive \"Jupyter Notebook\" is created to display input texts and their classification results under `results`.",
+            "category": "Human Computer Interaction",
+            "satisfied": null
+        }
+    ],
+    "preferences": [
+        {
+            "preference_id": 0,
+            "criteria": "The Jupyter Notebook should explain how transfer learning was applied and its impact on model performance.",
+            "satisfied": null
+        },
+        {
+            "preference_id": 1,
+            "criteria": "The confusion matrix visualization should clearly differentiate between correctly and incorrectly classified samples.",
+            "satisfied": null
+        },
+        {
+            "preference_id": 2,
+            "criteria": "The system should allow for easy retraining of the \"BERT\" model with new data.",
+            "satisfied": null
+        }
+    ],
+    "is_kaggle_api_needed": false,
+    "is_training_needed": true,
+    "is_web_navigation_needed": false,
+    "judge_stats": [
+        {
+            "requirement_index": 0,
+            "criteria": "The \"AG News\" dataset is loaded in `src/data_loader.py`.",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.0041025,
+                "inference_time": 1.8241732120513916,
+                "input_tokens": 1169,
+                "output_tokens": 118,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.55\nJustification: The workspace provided is completely empty, with a total node count of 0, indicating that there are no files or directories present. Consequently, there is no `src/data_loader.py` file available to verify whether the \"AG News\" dataset is loaded. The absence of any files or evidence makes it impossible to confirm the requirement. Given the empty workspace, my confidence in this judgment is moderate, as the lack of evidence is definitive, but the workspace's completeness is a significant factor in the confidence level."
+                ],
+                "confidence": 0.55,
+                "confidence_scores": [
+                    0.55
+                ]
+            },
+            "total_time": 2.8009305000305176
+        },
+        {
+            "requirement_index": 1,
+            "criteria": "Data preprocessing is performed in `src/data_loader.py`, including noise removal and tokenization.",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.00404,
+                "inference_time": 1.6359825134277344,
+                "input_tokens": 1172,
+                "output_tokens": 111,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.95\nJustification: The workspace is completely empty, as indicated by the project tree showing \"Total Nodes: 0.\" This means there is no `src/data_loader.py` file present, nor any other files or directories. Without any files, it is impossible for data preprocessing, including noise removal and tokenization, to be implemented in `src/data_loader.py`. The absence of any files provides definitive proof that the requirement is not met, leading to a high confidence level in this judgment."
+                ],
+                "confidence": 0.95,
+                "confidence_scores": [
+                    0.95
+                ]
+            },
+            "total_time": 2.8071911334991455
+        },
+        {
+            "requirement_index": 2,
+            "criteria": "The \"BERT\" model is applied for text classification and the parameters are saved under `models/saved_models/`.",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.004405,
+                "inference_time": 2.4604411125183105,
+                "input_tokens": 1178,
+                "output_tokens": 146,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.55\nJustification: The workspace provided is completely empty, with a total node count of zero, indicating that there are no files or directories present. This means there is no evidence of a BERT model being applied for text classification, nor any indication of parameters being saved under `models/saved_models/`. The absence of any files or directories makes it impossible to verify the implementation of the BERT model or the saving of parameters. Given the lack of any evidence, my confidence in this judgment is moderate, as the empty workspace strongly suggests non-compliance, but without any files to inspect, there remains a small possibility that the workspace is incomplete or not fully loaded."
+                ],
+                "confidence": 0.55,
+                "confidence_scores": [
+                    0.55
+                ]
+            },
+            "total_time": 3.8573949337005615
+        },
+        {
+            "requirement_index": 3,
+            "criteria": "The classification results are saved as `results/results.txt`.",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.0041825000000000005,
+                "inference_time": 2.2360446453094482,
+                "input_tokens": 1165,
+                "output_tokens": 127,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.55\nJustification: The workspace provided is completely empty, with a total node count of zero, indicating that there are no files or directories present. Consequently, there is no evidence of a `results/results.txt` file or any other files that might contain classification results. The absence of any files makes it impossible to verify whether the classification results are saved as specified. Given the lack of any project structure or files, my confidence in this judgment is moderate, as the absence of evidence is strong but not definitive proof that the requirement could not be met if the workspace were complete."
+                ],
+                "confidence": 0.55,
+                "confidence_scores": [
+                    0.55
+                ]
+            },
+            "total_time": 3.3470120429992676
+        },
+        {
+            "requirement_index": 4,
+            "criteria": "The confusion matrix of classification result is visualized using \"seaborn,\" and saved as `results/figures/confusion_matrix.png`.",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.0042450000000000005,
+                "inference_time": 2.1323893070220947,
+                "input_tokens": 1182,
+                "output_tokens": 129,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.55\nJustification: The workspace provided is completely empty, with no files or directories present. This means there is no evidence of any code implementation, including the visualization of a confusion matrix using \"seaborn\" or the saving of such a visualization as `results/figures/confusion_matrix.png`. The absence of any files or project structure makes it impossible to verify the requirement. Given the complete lack of evidence, my confidence in the judgment is moderate, as the workspace is empty, but the requirement is specific and would typically be straightforward to verify if the files were present."
+                ],
+                "confidence": 0.55,
+                "confidence_scores": [
+                    0.55
+                ]
+            },
+            "total_time": 3.3888051509857178
+        },
+        {
+            "requirement_index": 5,
+            "criteria": "An interactive \"Jupyter Notebook\" is created to display input texts and their classification results under `results`.",
+            "satisfied": false,
+            "llm_stats": {
+                "cost": 0.0042475,
+                "inference_time": 2.866222381591797,
+                "input_tokens": 1175,
+                "output_tokens": 131,
+                "satisfied": false,
+                "reason": [
+                    "<UNSATISFIED>\nConfidence: 0.55\nJustification: The workspace provided is completely empty, with a total node count of zero, indicating that there are no files or directories present. This includes the absence of any Jupyter Notebook files that could be used to display input texts and their classification results under a `results` directory. Due to the lack of any evidence of a Jupyter Notebook or any project files, I cannot confirm the existence or implementation of the required interactive notebook. The confidence level is set at 0.55, reflecting the absence of evidence in an incomplete workspace, which makes it impossible to verify the requirement."
+                ],
+                "confidence": 0.55,
+                "confidence_scores": [
+                    0.55
+                ]
+            },
+            "total_time": 4.655374765396118
+        }
+    ]
+}

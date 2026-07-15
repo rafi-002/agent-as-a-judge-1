@@ -182,3 +182,15 @@ CONFIDENCE_CALIBRATION*.md
 CONFIDENCE_CALIBRATION*.tex
 EXPERIMENTAL_RESULTS.md
 PROJECT_STATUS.md
+
+# Scratch/throwaway local environments and test artifacts (not part of the project)
+external/
+.tools/
+.vscode/
+smoke-test-matrix/
+smoke-test-matrix-2/
+smoke-test-matrix-3/
+scripts/tmp_confidence_*.json
+
+# Downloaded third-party reference material (not our work product)
+confidence calibration in llm.pdf

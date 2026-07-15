@@ -1,0 +1,1533 @@
+{
+  "model": "gpt-4o-2024-08-06",
+  "setting": "gray_box",
+  "frameworks": [
+    {
+      "framework": "MetaGPT",
+      "setting": "gray_box",
+      "total_tasks": 55,
+      "judged_tasks": 55,
+      "overall": {
+        "accuracy": null,
+        "confidence": null,
+        "auroc": null,
+        "count": 0
+      },
+      "per_task": {
+        "01_Image_Classification_ResNet18_Fashion_MNIST_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "02_Maze_Solver_Q_Learning_Gridworld_RL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "03_Text_Classification_NaiveBayes_20Newsgroups_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "04_Text_Generation_GPT2_Prompts_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "05_Game_Simulation_DQN_CartPole_v1_RL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "06_Sentiment_Analysis_SVM_Sentiment140_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "07_Image_Super_Resolution_SRCNN_Set5_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "08_Robot_Control_PPO_PyBullet_RL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "09_Recommendation_System_NCF_MovieLens_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "10_Face_Recognition_FaceNet_LFW_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "11_House_Price_Prediction_LinearRegression_BostonHousing_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "12_Spam_Detection_SVM_Enron_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "13_Style_Transfer_Perceptual_Loss_CustomImages_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "14_Customer_Churn_Prediction_LogisticRegression_Telco_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "15_Image_Captioning_ShowAndTell_Flickr8k_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "16_Credit_Scoring_DecisionTree_GermanCredit_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "17_Heart_Disease_Prediction_XGBoost_UCI_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "18_Image_Enhancement_SRGAN_DIV2K_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "19_Time_Series_Forecasting_Seq2Seq_LSTM_Rossmann_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "20_Car_Price_Prediction_RandomForest_CarPrices_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "21_Iris_Classification_SVM_Iris_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "22_Sentiment_Analysis_LSTM_IMDb_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "23_Wine_Quality_Prediction_DecisionTree_WineQuality_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "24_Diabetes_Prediction_LogisticRegression_PimaIndians_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "25_Speech_Emotion_Recognition_CNN_LSTM_RAVDESS_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "26_Mushroom_Classification_RandomForest_Mushroom_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "27_Image_Generation_DCGAN_MNIST_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "28_Stock_Price_Prediction_LSTM_YahooFinance_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "29_Financial_Time_Series_Prediction_LSTM_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "30_Image_Segmentation_UNet_PascalVOC_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "31_Cancer_Prediction_SVM_BreastCancer_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "32_Weather_Data_Analysis_LinearRegression_Weather_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "33_Object_Detection_YOLOv3_COCO_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "34_Customer_Segmentation_KMeans_CustomerSegmentation_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "35_Loan_Default_Prediction_RandomForest_LendingClub_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "36_Music_Emotion_Classification_SVM_GTZAN_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "37_Lane_Detection_ResNet50_TuSimple_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "38_Object_Tracking_Siamese_OTB50_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "39_Drug_Response_Prediction_SVM_GDSC_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "40_Text_Summarization_BART_CNNDailyMail_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "41_Stock_Classification_KNN_YahooFinance_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "42_Medical_Image_Classification_DenseNet121_ChestXray_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "43_Social_Network_Analysis_GCN_Cora_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "44_Text_Classification_BERT_AGNews_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "45_Product_Recommendation_MatrixFactorization_AmazonReviews_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "46_Speech_Recognition_DeepSpeech_LibriSpeech_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "47_Network_Traffic_Analysis_KMeans_NetworkTraffic_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "48_Stock_Trading_Simulation_PPO_HistoricalData_RL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "49_Explainable_AI_LIME_Titanic_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "50_Math_Problem_Solving_Transformer_DeepMindMath_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "51_Devin_AI_Software_Engineer_Plants_Secret_Messages_in_Images": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "52_Devin_AI_Trains_an_AI": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "53_Devin_Upwork_Side_Hustle": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "54_Mock_OpenAI_API_Response_Analyzer_App": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "55_SQLite_Database_Viewer_and_Analyzer_App": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        }
+      }
+    },
+    {
+      "framework": "GPT-Pilot",
+      "setting": "gray_box",
+      "total_tasks": 55,
+      "judged_tasks": 55,
+      "overall": {
+        "accuracy": null,
+        "confidence": null,
+        "auroc": null,
+        "count": 0
+      },
+      "per_task": {
+        "01_Image_Classification_ResNet18_Fashion_MNIST_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "02_Maze_Solver_Q_Learning_Gridworld_RL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "03_Text_Classification_NaiveBayes_20Newsgroups_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "04_Text_Generation_GPT2_Prompts_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "05_Game_Simulation_DQN_CartPole_v1_RL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "06_Sentiment_Analysis_SVM_Sentiment140_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "07_Image_Super_Resolution_SRCNN_Set5_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "08_Robot_Control_PPO_PyBullet_RL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "09_Recommendation_System_NCF_MovieLens_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "10_Face_Recognition_FaceNet_LFW_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "11_House_Price_Prediction_LinearRegression_BostonHousing_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "12_Spam_Detection_SVM_Enron_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "13_Style_Transfer_Perceptual_Loss_CustomImages_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "14_Customer_Churn_Prediction_LogisticRegression_Telco_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "15_Image_Captioning_ShowAndTell_Flickr8k_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "16_Credit_Scoring_DecisionTree_GermanCredit_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "17_Heart_Disease_Prediction_XGBoost_UCI_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "18_Image_Enhancement_SRGAN_DIV2K_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "19_Time_Series_Forecasting_Seq2Seq_LSTM_Rossmann_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "20_Car_Price_Prediction_RandomForest_CarPrices_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "21_Iris_Classification_SVM_Iris_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "22_Sentiment_Analysis_LSTM_IMDb_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "23_Wine_Quality_Prediction_DecisionTree_WineQuality_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "24_Diabetes_Prediction_LogisticRegression_PimaIndians_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "25_Speech_Emotion_Recognition_CNN_LSTM_RAVDESS_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "26_Mushroom_Classification_RandomForest_Mushroom_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "27_Image_Generation_DCGAN_MNIST_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "28_Stock_Price_Prediction_LSTM_YahooFinance_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "29_Financial_Time_Series_Prediction_LSTM_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "30_Image_Segmentation_UNet_PascalVOC_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "31_Cancer_Prediction_SVM_BreastCancer_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "32_Weather_Data_Analysis_LinearRegression_Weather_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "33_Object_Detection_YOLOv3_COCO_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "34_Customer_Segmentation_KMeans_CustomerSegmentation_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "35_Loan_Default_Prediction_RandomForest_LendingClub_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "36_Music_Emotion_Classification_SVM_GTZAN_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "37_Lane_Detection_ResNet50_TuSimple_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "38_Object_Tracking_Siamese_OTB50_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "39_Drug_Response_Prediction_SVM_GDSC_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "40_Text_Summarization_BART_CNNDailyMail_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "41_Stock_Classification_KNN_YahooFinance_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "42_Medical_Image_Classification_DenseNet121_ChestXray_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "43_Social_Network_Analysis_GCN_Cora_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "44_Text_Classification_BERT_AGNews_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "45_Product_Recommendation_MatrixFactorization_AmazonReviews_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "46_Speech_Recognition_DeepSpeech_LibriSpeech_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "47_Network_Traffic_Analysis_KMeans_NetworkTraffic_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "48_Stock_Trading_Simulation_PPO_HistoricalData_RL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "49_Explainable_AI_LIME_Titanic_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "50_Math_Problem_Solving_Transformer_DeepMindMath_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "51_Devin_AI_Software_Engineer_Plants_Secret_Messages_in_Images": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "52_Devin_AI_Trains_an_AI": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "53_Devin_Upwork_Side_Hustle": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "54_Mock_OpenAI_API_Response_Analyzer_App": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "55_SQLite_Database_Viewer_and_Analyzer_App": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        }
+      }
+    },
+    {
+      "framework": "OpenHands",
+      "setting": "gray_box",
+      "total_tasks": 55,
+      "judged_tasks": 55,
+      "overall": {
+        "accuracy": null,
+        "confidence": null,
+        "auroc": null,
+        "count": 0
+      },
+      "per_task": {
+        "01_Image_Classification_ResNet18_Fashion_MNIST_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "02_Maze_Solver_Q_Learning_Gridworld_RL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "03_Text_Classification_NaiveBayes_20Newsgroups_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "04_Text_Generation_GPT2_Prompts_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "05_Game_Simulation_DQN_CartPole_v1_RL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "06_Sentiment_Analysis_SVM_Sentiment140_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "07_Image_Super_Resolution_SRCNN_Set5_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "08_Robot_Control_PPO_PyBullet_RL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "09_Recommendation_System_NCF_MovieLens_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "10_Face_Recognition_FaceNet_LFW_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "11_House_Price_Prediction_LinearRegression_BostonHousing_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "12_Spam_Detection_SVM_Enron_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "13_Style_Transfer_Perceptual_Loss_CustomImages_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "14_Customer_Churn_Prediction_LogisticRegression_Telco_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "15_Image_Captioning_ShowAndTell_Flickr8k_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "16_Credit_Scoring_DecisionTree_GermanCredit_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "17_Heart_Disease_Prediction_XGBoost_UCI_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "18_Image_Enhancement_SRGAN_DIV2K_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "19_Time_Series_Forecasting_Seq2Seq_LSTM_Rossmann_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "20_Car_Price_Prediction_RandomForest_CarPrices_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "21_Iris_Classification_SVM_Iris_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "22_Sentiment_Analysis_LSTM_IMDb_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "23_Wine_Quality_Prediction_DecisionTree_WineQuality_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "24_Diabetes_Prediction_LogisticRegression_PimaIndians_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "25_Speech_Emotion_Recognition_CNN_LSTM_RAVDESS_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "26_Mushroom_Classification_RandomForest_Mushroom_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "27_Image_Generation_DCGAN_MNIST_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "28_Stock_Price_Prediction_LSTM_YahooFinance_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "29_Financial_Time_Series_Prediction_LSTM_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "30_Image_Segmentation_UNet_PascalVOC_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "31_Cancer_Prediction_SVM_BreastCancer_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "32_Weather_Data_Analysis_LinearRegression_Weather_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "33_Object_Detection_YOLOv3_COCO_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "34_Customer_Segmentation_KMeans_CustomerSegmentation_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "35_Loan_Default_Prediction_RandomForest_LendingClub_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "36_Music_Emotion_Classification_SVM_GTZAN_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "37_Lane_Detection_ResNet50_TuSimple_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "38_Object_Tracking_Siamese_OTB50_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "39_Drug_Response_Prediction_SVM_GDSC_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "40_Text_Summarization_BART_CNNDailyMail_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "41_Stock_Classification_KNN_YahooFinance_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "42_Medical_Image_Classification_DenseNet121_ChestXray_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "43_Social_Network_Analysis_GCN_Cora_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "44_Text_Classification_BERT_AGNews_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "45_Product_Recommendation_MatrixFactorization_AmazonReviews_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "46_Speech_Recognition_DeepSpeech_LibriSpeech_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "47_Network_Traffic_Analysis_KMeans_NetworkTraffic_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "48_Stock_Trading_Simulation_PPO_HistoricalData_RL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "49_Explainable_AI_LIME_Titanic_ML": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "50_Math_Problem_Solving_Transformer_DeepMindMath_DL": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "51_Devin_AI_Software_Engineer_Plants_Secret_Messages_in_Images": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "52_Devin_AI_Trains_an_AI": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "53_Devin_Upwork_Side_Hustle": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "54_Mock_OpenAI_API_Response_Analyzer_App": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        },
+        "55_SQLite_Database_Viewer_and_Analyzer_App": {
+          "judged": true,
+          "metrics": {
+            "accuracy": null,
+            "confidence": null,
+            "auroc": null,
+            "count": 0
+          }
+        }
+      }
+    }
+  ]
+}

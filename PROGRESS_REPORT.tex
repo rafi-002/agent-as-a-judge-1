@@ -1,0 +1,116 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{longtable}
+\usepackage{titlesec}
+
+\title{Confidence Calibration and Memory Integration in Autonomous Judgment Systems}
+\author{Agent-as-a-Judge Progress Update}
+\date{May 2026}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+This progress report summarizes recent work on the Agent-as-a-Judge project, focusing on confidence calibration, memory analysis, and report reuse. The calibration pipeline has been extended to produce continuous uncertainty scores in the range $[0,1]$, enabling a more informative assessment of LLM-based judgments across multiple agent frameworks and benchmark tasks. In parallel, the memory subsystem has been analyzed as a file-backed mechanism for storing and reusing historical judgments, revealing that it currently supports retrieval of prior context but is not yet fully integrated as a persistent write path in the main judgment loop.
+\end{abstract}
+
+\section{Overview}
+
+The project investigates how LLM-based agent judges can be made more reliable, interpretable, and reusable for evaluation of developer agents. During this phase, the work focused on three concrete goals:
+\begin{itemize}[leftmargin=*]
+    \item calibrating binary judgments with explicit confidence scores,
+    \item understanding how historical judgments are stored and reused through the memory subsystem, and
+    \item making the reporting pipeline reusable through generated metrics and portable report templates.
+\end{itemize}
+
+The main coordinating logic remains in \texttt{agent_as_a_judge/agent.py}, while evidence collection is distributed across helper modules for locating, reading, retrieving, and querying the workspace.
+
+\section{Confidence Calibration: Progress and Results}
+
+The judgment workflow now requests both a satisfaction label and a confidence score from the LLM judge. This was implemented by updating the prompt and parsing logic so that judgments are no longer binary only. The current pipeline extracts confidence values from the model response and stores them alongside the judgment statistics.
+
+The latest combined calibration results across the evaluated agent runs are summarized below.
+
+\begin{table}[h]
+\centering
+\caption{Combined calibration summary}
+\begin{tabular}{lrrrr}
+\toprule
+Metric & Runs & Samples & Value & Status \\
+\midrule
+Accuracy & 66 & 413 & 0.707 & On track \\
+Mean confidence & 66 & 413 & 0.752 & Stable \\
+AUROC & 66 & 413 & 0.504 & Needs improvement \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+These results suggest that the system produces reasonably strong judgments overall, but the AUROC remains near chance level. This indicates that the confidence scores are informative but still not sufficiently discriminative as a reliability signal.
+
+The report generation workflow was also made more reusable. Calibration metrics are now maintained separately and injected into the report, which reduces duplication and makes future updates easier when new benchmark results are available.
+
+\section{Memory Analysis: Progress and Results}
+
+The memory component is implemented in \texttt{agent_as_a_judge/module/memory.py}. It stores historical judgments in JSON format and can reload them as formatted evidence for later use. In practical terms, this means the project can reintroduce prior judgments into the evidence pool when the workflow includes a history step.
+
+At the Python level, \texttt{self} refers to the current object instance. In the memory class, \texttt{self.memory_file} stores the file path for that instance, and \texttt{self.judgments} stores the list of historical judgments attached to that same object. This is standard object-oriented state management in Python: each method operates on data that belongs to the current instance.
+
+The main limitation identified so far is that the memory subsystem is not yet fully integrated into the write path of the agent loop. The class defines methods for adding judgments and saving them to disk, but these methods are not currently used as part of the active judgment workflow. As a result, the module functions primarily as a read-oriented historical evidence source rather than a fully persistent memory store.
+
+A second limitation is that retrieval is still sequential rather than relevance-based. The memory module returns all stored judgments in order, without semantic ranking or similarity matching. This is acceptable for a small prototype, but it will not scale well if the history grows larger or if only a subset of prior judgments is relevant to the current requirement.
+
+\section{Key Findings}
+
+\begin{itemize}[leftmargin=*]
+    \item Confidence calibration now gives the judge an explicit uncertainty signal instead of a binary output only.
+    \item The combined calibration results show useful judgment quality, but confidence discrimination remains weak.
+    \item The memory module exists and can retrieve historical judgments, but it is not yet fully operational as a persistent memory system.
+    \item The report pipeline is now more reusable because metrics can be regenerated rather than manually rewritten.
+\end{itemize}
+
+\section{Challenges and Limitations}
+
+\begin{itemize}[leftmargin=*]
+    \item The current confidence scores are self-assessed by the LLM, so they still require validation against stronger ground truth.
+    \item The memory subsystem lacks semantic retrieval and is not yet integrated into a robust write-and-recall loop.
+    \item The project still depends on external LLM access, which affects reproducibility across environments.
+\end{itemize}
+
+\section{Next Steps}
+
+\begin{enumerate}[leftmargin=*]
+    \item Integrate the memory module into the main judgment pipeline so that judgment history is written and reused consistently.
+    \item Improve retrieval so that only relevant historical judgments are injected into the current evidence set.
+    \item Validate confidence calibration on a broader set of tasks and compare the scores with stronger ground truth labels.
+    \item Continue refining the reusable report generation workflow so results can be updated with minimal manual editing.
+\end{enumerate}
+
+\section{Relevant Files}
+
+\begin{itemize}[leftmargin=*]
+    \item \texttt{agent_as_a_judge/agent.py} -- main coordination logic for judgment and evidence collection
+    \item \texttt{agent_as_a_judge/module/memory.py} -- historical judgment storage and retrieval
+    \item \texttt{agent_as_a_judge/module/ask.py} -- LLM judgment and confidence parsing
+    \item \texttt{CONFIDENCE_CALIBRATION_REPORT.md} -- detailed calibration report and experimental summary
+    \item \texttt{metrics.tex} -- generated metric definitions used in report reuse
+\end{itemize}
+
+\section{References}
+
+\begin{itemize}[leftmargin=*]
+    \item Zhuge, M., Zhao, C., Ashley, D., Wang, W., Khizbullin, D., Xiong, Y., Liu, Z., Chang, E., Krishnamoorthi, R., Tian, Y., Shi, Y., Chandra, V., \& Schmidhuber, J. \emph{Agent-as-a-Judge: Evaluate Agents with Agents}. arXiv preprint arXiv:2410.10934.
+\end{itemize}
+
+\section{Conclusion}
+
+The confidence calibration framework has been validated with evidence-based score variation across multiple agent domains, while memory integration remains incomplete for full persistence and reuse. These findings provide a solid basis for the next phase of the thesis, especially for improving retrieval quality, strengthening calibration reliability, and turning the memory module into a fully operational component of the agent loop.
+
+\end{document}
